@@ -1,0 +1,2628 @@
+{
+  "generatedAt": "2026-11-27T16:05:49.153Z",
+  "cadenceDays": 7,
+  "method": "Пакетный запрос Wikidata P35 и P6 с обязательной официальной сверкой министра иностранных дел",
+  "note": "Пакетная сверка P35/P6 через Wikidata. Подтверждено значений: 151. Министры иностранных дел требуют официальной сверки. Сборка 2026-11-21c.",
+  "records": {
+    "br": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Луис Инасиу Лула да Силва",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Palácio do Planalto",
+          "u": "https://www.gov.br/planalto/pt-br"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Itamaraty",
+          "u": "https://www.gov.br/mre/pt-br"
+        }
+      }
+    ],
+    "pt": [
+      {
+        "role": "Президент Республики",
+        "name": "Антониу Жозе Сегуру",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidência da República",
+          "u": "https://www.presidencia.pt/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Луиш Монтенегру",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo de Portugal",
+          "u": "https://www.portugal.gov.pt/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Portal Diplomático",
+          "u": "https://www.portaldiplomatico.mne.gov.pt/"
+        }
+      }
+    ],
+    "ao": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Жоау Лоуренсу",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo de Angola",
+          "u": "https://governo.gov.ao/"
+        }
+      },
+      {
+        "role": "Министр внешних сношений",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MIREX",
+          "u": "https://mirex.gov.ao/"
+        }
+      }
+    ],
+    "mz": [
+      {
+        "role": "Президент Республики",
+        "name": "Даниэл Шапу",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Portal do Governo",
+          "u": "https://www.portaldogoverno.gov.mz/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Maria Benvida Levy",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Portal do Governo",
+          "u": "https://www.portaldogoverno.gov.mz/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и сотрудничества",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINEC",
+          "u": "https://www.minec.gov.mz/"
+        }
+      }
+    ],
+    "cv": [
+      {
+        "role": "Президент Республики",
+        "name": "Жозе Мария Невеш",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidência",
+          "u": "https://www.presidencia.cv/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Франсишку Авелину Виейра де Карвалью",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo de Cabo Verde",
+          "u": "https://www.governo.cv/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MNE",
+          "u": "https://www.mne.gov.cv/"
+        }
+      }
+    ],
+    "gw": [
+      {
+        "role": "Глава государства",
+        "name": "Жозе Мариу Ваш",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo da Guiné-Bissau",
+          "u": "https://www.gov.gw/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Руи Дуарте ди Баррош",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo da Guiné-Bissau",
+          "u": "https://www.gov.gw/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MNE",
+          "u": "https://www.mne.gov.gw/"
+        }
+      }
+    ],
+    "st": [
+      {
+        "role": "Президент Республики",
+        "name": "Карлуш Вила-Нова",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidência",
+          "u": "https://www.presidencia.st/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Américo Ramos",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governo",
+          "u": "https://www.gov.st/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MNE",
+          "u": "https://www.mne.gov.st/"
+        }
+      }
+    ],
+    "gq": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Теодоро Обианг Нгема Мбасого",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Guinea Ecuatorial Press",
+          "u": "https://www.guineaecuatorialpress.com/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Мануэль Оса Нсуэ Нсуа",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Gobierno",
+          "u": "https://www.guineaecuatorialpress.com/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MAECE",
+          "u": "https://www.maece.gq/"
+        }
+      }
+    ],
+    "tl": [
+      {
+        "role": "Президент Республики",
+        "name": "Жозе Рамуш-Орта",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidência",
+          "u": "https://www.presidencia.tl/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Шанана Гужмау",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Timor-Leste",
+          "u": "https://www.timor-leste.gov.tl/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и сотрудничества",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MNEC",
+          "u": "https://mne.gov.tl/"
+        }
+      }
+    ],
+    "ar": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Хавьер Милей",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Casa Rosada",
+          "u": "https://www.casarosada.gob.ar/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел, международной торговли и вероисповедания",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Cancillería Argentina",
+          "u": "https://www.cancilleria.gob.ar/"
+        }
+      }
+    ],
+    "cl": [
+      {
+        "role": "Президент Республики",
+        "name": "Хосе Антонио Каст",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Gobierno de Chile",
+          "u": "https://www.gob.cl/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINREL",
+          "u": "https://www.minrel.gob.cl/"
+        }
+      }
+    ],
+    "pe": [
+      {
+        "role": "Президент Республики",
+        "name": "Кейко Фухимори",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Gobierno del Perú",
+          "u": "https://www.gob.pe/"
+        }
+      },
+      {
+        "role": "Председатель Совета министров",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "PCM",
+          "u": "https://www.gob.pe/pcm"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "RREE",
+          "u": "https://www.rree.gob.pe/"
+        }
+      }
+    ],
+    "co": [
+      {
+        "role": "Президент Республики",
+        "name": "Абелардо де ла Эсприэлья",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Colombia",
+          "u": "https://www.presidencia.gov.co/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Cancillería",
+          "u": "https://www.cancilleria.gov.co/"
+        }
+      }
+    ],
+    "ec": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Даниэль Нобоа",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia del Ecuador",
+          "u": "https://www.presidencia.gob.ec/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и мобильности человека",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Cancillería",
+          "u": "https://www.cancilleria.gob.ec/"
+        }
+      }
+    ],
+    "bo": [
+      {
+        "role": "Президент Многонационального Государства",
+        "name": "Родриго Пас Перейра",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Bolivia",
+          "u": "https://www.presidencia.gob.bo/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Cancillería",
+          "u": "https://www.cancilleria.gob.bo/"
+        }
+      }
+    ],
+    "py": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Педро Альяна",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia del Paraguay",
+          "u": "https://www.presidencia.gov.py/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MRE",
+          "u": "https://www.mre.gov.py/"
+        }
+      }
+    ],
+    "uy": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Яманду Орси",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Uruguay",
+          "u": "https://www.presidencia.gub.uy/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MRREE",
+          "u": "https://www.mrree.gub.uy/"
+        }
+      }
+    ],
+    "ve": [
+      {
+        "role": "Глава государства",
+        "name": "Дельси Родригес",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia",
+          "u": "https://www.presidencia.gob.ve/"
+        }
+      },
+      {
+        "role": "Народный министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MPPRE",
+          "u": "https://mppre.gob.ve/"
+        }
+      }
+    ],
+    "gy": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Ирфаан Али",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://presidency.gov.gy/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Марк Филлипс",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://opm.gov.gy/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINFOR",
+          "u": "https://www.minfor.gov.gy/"
+        }
+      }
+    ],
+    "sr": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Дженнифер Гирлингс-Саймонс",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Kabinet van de President",
+          "u": "https://gov.sr/"
+        }
+      },
+      {
+        "role": "Вице-президент",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Kabinet van de President",
+          "u": "https://gov.sr/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "BIBIS",
+          "u": "https://www.gov.sr/"
+        }
+      }
+    ],
+    "mx": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Клаудия Шейнбаум",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de la República",
+          "u": "https://www.gob.mx/presidencia"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "SRE",
+          "u": "https://www.gob.mx/sre"
+        }
+      }
+    ],
+    "bz": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Джонни Брисеньо",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government Press Office",
+          "u": "https://www.pressoffice.gov.bz/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://www.governorgeneral.gov.bz/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.bz/"
+        }
+      }
+    ],
+    "gt": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Бернардо Аревало",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Gobierno de Guatemala",
+          "u": "https://www.guatemala.gob.gt/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINEX",
+          "u": "https://www.minex.gob.gt/"
+        }
+      }
+    ],
+    "hn": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Насри Асфура",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Honduras",
+          "u": "https://www.presidencia.gob.hn/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "SRE",
+          "u": "https://www.sre.gob.hn/"
+        }
+      }
+    ],
+    "sv": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Найиб Букеле",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de El Salvador",
+          "u": "https://www.presidencia.gob.sv/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "RREE",
+          "u": "https://rree.gob.sv/"
+        }
+      }
+    ],
+    "ni": [
+      {
+        "role": "Президент Республики",
+        "name": "Даниэль Ортега",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Nicaragua",
+          "u": "https://www.presidencia.gob.ni/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Cancillería",
+          "u": "https://www.cancilleria.gob.ni/"
+        }
+      }
+    ],
+    "cr": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Лаура Фернандес Дельгадо",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Costa Rica",
+          "u": "https://www.presidencia.go.cr/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и вероисповеданий",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "RREE",
+          "u": "https://www.rree.go.cr/"
+        }
+      }
+    ],
+    "pa": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Хосе Рауль Мулино",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Panamá",
+          "u": "https://www.presidencia.gob.pa/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MIRE",
+          "u": "https://www.mire.gob.pa/"
+        }
+      }
+    ],
+    "cu": [
+      {
+        "role": "Президент Республики",
+        "name": "Мигель Диас-Канель",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Cuba",
+          "u": "https://www.presidencia.gob.cu/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Мануэль Марреро Крус",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia de Cuba",
+          "u": "https://www.presidencia.gob.cu/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINREX",
+          "u": "https://www.minrex.gob.cu/"
+        }
+      }
+    ],
+    "ht": [
+      {
+        "role": "Глава государства",
+        "name": "Conselho Presidencial de Transição",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://www.primature.gouv.ht/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Аликс Дидье Фис-Эме",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://www.primature.gouv.ht/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и вероисповеданий",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MAE",
+          "u": "https://www.mae.gouv.ht/"
+        }
+      }
+    ],
+    "do": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Луис Абинадер",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidencia",
+          "u": "https://www.presidencia.gob.do/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MIREX",
+          "u": "https://mirex.gob.do/"
+        }
+      }
+    ],
+    "jm": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Эндрю Холнесс",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://opm.gov.jm/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "King's House",
+          "u": "https://kingshouse.gov.jm/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и внешней торговли",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFAFT",
+          "u": "https://mfaft.gov.jm/"
+        }
+      }
+    ],
+    "tt": [
+      {
+        "role": "Президент Республики",
+        "name": "Кристин Кангалу",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://otp.tt/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Камла Персад-Биссессар",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://www.opm.gov.tt/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и дел КАРиком",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://foreign.gov.tt/"
+        }
+      }
+    ],
+    "bs": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Филип Дэвис",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://opm.gov.bs/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://www.bahamas.gov.bs/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MOFA",
+          "u": "https://mofa.gov.bs/"
+        }
+      }
+    ],
+    "bb": [
+      {
+        "role": "Президент Республики",
+        "name": "Сандра Мэйсон",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://www.gov.bb/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Миа Моттли",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Prime Minister's Office",
+          "u": "https://www.gov.bb/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел и внешней торговли",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFT",
+          "u": "https://www.foreign.gov.bb/"
+        }
+      }
+    ],
+    "ag": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Гастон Браун",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Antigua and Barbuda",
+          "u": "https://ab.gov.ag/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://ab.gov.ag/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://foreignaffairs.gov.ag/"
+        }
+      }
+    ],
+    "dm": [
+      {
+        "role": "Президент Содружества",
+        "name": "Сильвани Бёртон",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://opm.gov.dm/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Рузвельт Скеррит",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://opm.gov.dm/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://foreignaffairs.gov.dm/"
+        }
+      }
+    ],
+    "gd": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Дикон Митчелл",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Grenada",
+          "u": "https://www.gov.gd/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://www.gov.gd/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.gd/"
+        }
+      }
+    ],
+    "kn": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Терренс Дрю",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of St Kitts and Nevis",
+          "u": "https://www.gov.kn/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://www.gov.kn/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.kn/"
+        }
+      }
+    ],
+    "lc": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Филип Пьер",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Saint Lucia",
+          "u": "https://www.govt.lc/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://www.govt.lc/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MEA",
+          "u": "https://www.govt.lc/"
+        }
+      }
+    ],
+    "vc": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Годвин Фрайдей",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of SVG",
+          "u": "https://gov.vc/"
+        }
+      },
+      {
+        "role": "Генерал-губернатор (представитель главы государства)",
+        "name": "Карл III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Governor-General",
+          "u": "https://gov.vc/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://foreign.gov.vc/"
+        }
+      }
+    ],
+    "pr": [
+      {
+        "role": "Губернатор Содружества",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "La Fortaleza",
+          "u": "https://www.fortaleza.pr.gov/"
+        }
+      },
+      {
+        "role": "Государственный секретарь",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Departamento de Estado",
+          "u": "https://www.estado.pr.gov/"
+        }
+      },
+      {
+        "role": "Постоянный комиссар в Конгрессе США",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Палата представителей США",
+          "u": "https://www.house.gov/"
+        }
+      }
+    ],
+    "vi": [
+      {
+        "role": "Губернатор территории",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Government of the USVI",
+          "u": "https://www.vi.gov/"
+        }
+      },
+      {
+        "role": "Делегат в Конгрессе США",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Палата представителей США",
+          "u": "https://www.house.gov/"
+        }
+      }
+    ],
+    "vg": [
+      {
+        "role": "Губернатор (представитель главы государства)",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Government of the Virgin Islands",
+          "u": "https://bvi.gov.vg/"
+        }
+      },
+      {
+        "role": "Премьер",
+        "name": "Andrew Fahie",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of the Virgin Islands",
+          "u": "https://bvi.gov.vg/"
+        }
+      }
+    ],
+    "mq": [
+      {
+        "role": "Префект (представитель государства)",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Préfecture de la Martinique",
+          "u": "https://www.martinique.gouv.fr/"
+        }
+      },
+      {
+        "role": "Председатель территориальной ассамблеи",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Collectivité de Martinique",
+          "u": "https://www.collectivitedemartinique.mq/"
+        }
+      }
+    ],
+    "gp": [
+      {
+        "role": "Префект (представитель государства)",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Préfecture de la Guadeloupe",
+          "u": "https://www.guadeloupe.gouv.fr/"
+        }
+      },
+      {
+        "role": "Председатель регионального совета",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Région Guadeloupe",
+          "u": "https://www.regionguadeloupe.fr/"
+        }
+      }
+    ],
+    "ms": [
+      {
+        "role": "Губернатор (представитель главы государства)",
+        "name": "Harriet Cross",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Montserrat",
+          "u": "https://www.gov.ms/"
+        }
+      },
+      {
+        "role": "Премьер",
+        "name": "Reuben Meade",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Montserrat",
+          "u": "https://www.gov.ms/"
+        }
+      }
+    ],
+    "dz": [
+      {
+        "role": "Президент Республики",
+        "name": "Абдельмаджид Теббун",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.el-mouradia.dz/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Sifi Ghrieb",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Premier ministère",
+          "u": "https://www.premier-ministre.gov.dz/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MAE",
+          "u": "https://www.mae.gov.dz/"
+        }
+      }
+    ],
+    "eg": [
+      {
+        "role": "Президент Республики",
+        "name": "Абдель Фаттах Халиль ас-Сиси",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Presidency",
+          "u": "https://www.presidency.eg/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Мустафа Мадбули",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Cabinet",
+          "u": "https://www.cabinet.gov.eg/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.mfa.gov.eg/"
+        }
+      }
+    ],
+    "ly": [
+      {
+        "role": "Глава государства",
+        "name": "Мухаммед аль-Менфи",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Ливии",
+          "u": "https://gov.ly/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Абдель Хамид Дбейба",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Ливии",
+          "u": "https://gov.ly/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://foreign.gov.ly/"
+        }
+      }
+    ],
+    "ma": [
+      {
+        "role": "Король (глава государства)",
+        "name": "Мухаммед VI",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Maroc.ma",
+          "u": "https://www.maroc.ma/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Фатима Эззахра Эль-Мансури",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Chef du gouvernement",
+          "u": "https://www.cg.gov.ma/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.ma/"
+        }
+      }
+    ],
+    "sd": [
+      {
+        "role": "Глава государства",
+        "name": "Абдель Фаттах аль-Бурхан",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Судана",
+          "u": "https://www.presidency.gov.sd/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Абдалла Хамдук",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Судана",
+          "u": "https://www.presidency.gov.sd/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.sd/"
+        }
+      }
+    ],
+    "tn": [
+      {
+        "role": "Президент Республики",
+        "name": "Каис Саид",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.presidence.tn/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Сара Заафрани",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Chef du gouvernement",
+          "u": "https://www.tunisie.gov.tn/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.gov.tn/"
+        }
+      }
+    ],
+    "bw": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Дума Боко",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Botswana",
+          "u": "https://www.gov.bw/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Government of Botswana",
+          "u": "https://www.gov.bw/"
+        }
+      }
+    ],
+    "ls": [
+      {
+        "role": "Король (глава государства)",
+        "name": "Летсие III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Lesotho",
+          "u": "https://www.gov.ls/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Сэм Матекане",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Lesotho",
+          "u": "https://www.gov.ls/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://foreign.gov.ls/"
+        }
+      }
+    ],
+    "na": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Нетумбо Нанди-Ндайтва",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://www.opm.gov.na/"
+        }
+      },
+      {
+        "role": "Министр международных отношений и сотрудничества",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.na/"
+        }
+      }
+    ],
+    "sz": [
+      {
+        "role": "Король (глава государства)",
+        "name": "Мсвати III",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Eswatini",
+          "u": "https://www.gov.sz/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Рассел Дламини",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Government of Eswatini",
+          "u": "https://www.gov.sz/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Government of Eswatini",
+          "u": "https://www.gov.sz/"
+        }
+      }
+    ],
+    "za": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Сирил Рамафоса",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "The Presidency",
+          "u": "https://www.thepresidency.gov.za/"
+        }
+      },
+      {
+        "role": "Министр международных отношений и сотрудничества",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "DIRCO",
+          "u": "https://www.dirco.gov.za/"
+        }
+      }
+    ],
+    "bj": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Ромуальд Ваданьи",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence du Bénin",
+          "u": "https://www.gouv.bj/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.bj/"
+        }
+      }
+    ],
+    "bf": [
+      {
+        "role": "Глава государства",
+        "name": "Ибраим Траоре",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Буркина-Фасо",
+          "u": "https://www.gouvernement.gov.bf/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Аполлинер Йоахим Кьелем де Тамбела",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Буркина-Фасо",
+          "u": "https://www.gouvernement.gov.bf/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.gov.bf/"
+        }
+      }
+    ],
+    "ci": [
+      {
+        "role": "Президент Республики",
+        "name": "Алассан Уаттара",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de Côte d'Ivoire",
+          "u": "https://www.presidence.ci/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Робер Мамбе",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://www.gouv.ci/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.ci/"
+        }
+      }
+    ],
+    "gm": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Адама Бэрроу",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://presidency.gov.gm/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MOFA",
+          "u": "https://mofa.gov.gm/"
+        }
+      }
+    ],
+    "gh": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Джон Драмани Махама",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://presidency.gov.gh/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.gh/"
+        }
+      }
+    ],
+    "gn": [
+      {
+        "role": "Глава государства",
+        "name": "Мамади Думбуя",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Гвинеи",
+          "u": "https://presidence.gov.gn/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Амаду Ури Ба",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gov.gn/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MAE",
+          "u": "https://mae.gov.gn/"
+        }
+      }
+    ],
+    "lr": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Джозеф Бокай",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Executive Mansion",
+          "u": "https://www.emansion.gov.lr/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.lr/"
+        }
+      }
+    ],
+    "ml": [
+      {
+        "role": "Глава государства",
+        "name": "Ассими Гоита",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Мали",
+          "u": "https://primature.ml/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Абдулай Майга",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.ml/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gov.ml/"
+        }
+      }
+    ],
+    "mr": [
+      {
+        "role": "Президент Республики",
+        "name": "Мухаммед ульд аш-Шейх аль-Газуани",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gov.mr/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Мохтар ульд Джай",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gov.mr/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gov.mr/"
+        }
+      }
+    ],
+    "ne": [
+      {
+        "role": "Глава государства",
+        "name": "Омар Чиани",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Нигера",
+          "u": "https://presidence.ne/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Али Ламин Зейн",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.ne/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.ne/"
+        }
+      }
+    ],
+    "ng": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Бола Тинубу",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://statehouse.gov.ng/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.ng/"
+        }
+      }
+    ],
+    "sn": [
+      {
+        "role": "Президент Республики",
+        "name": "Бассиру Диомай Фай",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence du Sénégal",
+          "u": "https://www.presidence.sn/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Бассиру Диомай Фай",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.sn/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.gouv.sn/"
+        }
+      }
+    ],
+    "sl": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Джулиус Маада Био",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://statehouse.gov.sl/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFAIC",
+          "u": "https://mfaic.gov.sl/"
+        }
+      }
+    ],
+    "tg": [
+      {
+        "role": "Президент Совета министров",
+        "name": "Жан-Люсьен Сави де Тове",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gouv.tg/"
+        }
+      },
+      {
+        "role": "Президент Республики",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Présidence",
+          "u": "https://presidence.gouv.tg/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.tg/"
+        }
+      }
+    ],
+    "cm": [
+      {
+        "role": "Президент Республики",
+        "name": "Поль Бийя",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.prc.cm/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Жозеф Нгют",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Services du Premier ministre",
+          "u": "https://www.spm.gov.cm/"
+        }
+      },
+      {
+        "role": "Министр внешних сношений",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINREX",
+          "u": "https://www.diplomatie.cm/"
+        }
+      }
+    ],
+    "cf": [
+      {
+        "role": "Глава государства",
+        "name": "Фостен-Аршанж Туадера",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы ЦАР",
+          "u": "https://www.presidence.cf/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Феликс Молуа",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gouv.cf/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.cf/"
+        }
+      }
+    ],
+    "td": [
+      {
+        "role": "Глава государства",
+        "name": "Махамат Деби",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Чада",
+          "u": "https://presidence.td/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Падаке Альбер Пахими",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.td/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.td/"
+        }
+      }
+    ],
+    "cg": [
+      {
+        "role": "Президент Республики",
+        "name": "Дени Сассу-Нгессо",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://presidence.cg/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Анатоль Макоссо",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gouv.cg/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.cg/"
+        }
+      }
+    ],
+    "cd": [
+      {
+        "role": "Президент Республики",
+        "name": "Феликс Чисекеди",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.presidence.cd/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Сильвестр Илунга",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gouv.cd/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.cd/"
+        }
+      }
+    ],
+    "ga": [
+      {
+        "role": "Глава государства",
+        "name": "Брис Олиги Нгема",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Габона",
+          "u": "https://presidence.ga/"
+        }
+      },
+      {
+        "role": "Глава правительства",
+        "name": "Раймон Ндонг Сима",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://primature.gouv.ga/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.ga/"
+        }
+      }
+    ],
+    "km": [
+      {
+        "role": "Президент Союза",
+        "name": "Азали Ассумани",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de l'Union",
+          "u": "https://beit-salam.km/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gouv.km/"
+        }
+      }
+    ],
+    "dj": [
+      {
+        "role": "Президент Республики",
+        "name": "Исмаил Омар Гелле",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.presidence.dj/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Камил Абдулкадер Мохамед",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://www.primature.dj/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.dj/"
+        }
+      }
+    ],
+    "mg": [
+      {
+        "role": "Президент Республики",
+        "name": "Микаэль Рандрианирина",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://www.presidence.gov.mg/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Mamitiana Rajaonarison",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Primature",
+          "u": "https://www.primature.gov.mg/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://www.diplomatie.gov.mg/"
+        }
+      }
+    ],
+    "mu": [
+      {
+        "role": "Президент Республики",
+        "name": "Дхарам Гокхул",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://president.govmu.org/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Правинд Джагнот",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Prime Minister's Office",
+          "u": "https://pmo.govmu.org/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://foreign.govmu.org/"
+        }
+      }
+    ],
+    "sc": [
+      {
+        "role": "Президент Республики",
+        "name": "Патрик Эрмини",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://www.statehouse.gov.sc/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Foreign Affairs",
+          "u": "https://www.mfa.gov.sc/"
+        }
+      }
+    ],
+    "so": [
+      {
+        "role": "Президент Федеративной Республики",
+        "name": "Хасан Шейх Махмуд",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Villa Somalia",
+          "u": "https://villa.gov.so/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Хамза Абди Барре",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://opm.gov.so/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.so/"
+        }
+      }
+    ],
+    "er": [
+      {
+        "role": "Президент Государства",
+        "name": "Исайяс Афеворки",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные источники Эритреи",
+          "u": "https://shabait.com/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Официальные источники Эритреи",
+          "u": "https://shabait.com/"
+        }
+      }
+    ],
+    "et": [
+      {
+        "role": "Премьер-министр (глава правительства)",
+        "name": "Абий Ахмед Али",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://www.pmo.gov.et/"
+        }
+      },
+      {
+        "role": "Президент Республики",
+        "name": "Тайе Ацке-Селассие",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://www.president.gov.et/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://mfa.gov.et/"
+        }
+      }
+    ],
+    "bi": [
+      {
+        "role": "Президент Республики",
+        "name": "Эварист Ндайишимийе",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Présidence de la République",
+          "u": "https://presidence.gov.bi/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "Diplomatie",
+          "u": "https://diplomatie.gov.bi/"
+        }
+      }
+    ],
+    "ke": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Уильям Руто",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://www.president.go.ke/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.mfa.go.ke/"
+        }
+      }
+    ],
+    "mw": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Питер Мутарика",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://www.statehouse.gov.mw/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.mfa.gov.mw/"
+        }
+      }
+    ],
+    "rw": [
+      {
+        "role": "Президент Республики",
+        "name": "Поль Кагаме",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://www.gov.rw/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Justin Nsengiyumva",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://www.primature.gov.rw/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MINAFFET",
+          "u": "https://www.minaffet.gov.rw/"
+        }
+      }
+    ],
+    "tz": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Самия Хасан Сулуху",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Ikulu",
+          "u": "https://ikulu.go.tz/"
+        }
+      },
+      {
+        "role": "Премьер-министр",
+        "name": "Самия Хасан Сулуху",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the Prime Minister",
+          "u": "https://www.pm.go.tz/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.foreign.go.tz/"
+        }
+      }
+    ],
+    "ug": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Йовери Кагута Мусевени",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://www.statehouse.go.ug/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.mofa.go.ug/"
+        }
+      }
+    ],
+    "ss": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Салва Киир",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Официальные органы Южного Судана",
+          "u": "https://goss.org/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFAIC",
+          "u": "https://mofaic.gov.ss/"
+        }
+      }
+    ],
+    "zm": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Хакаинде Хичилема",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "State House",
+          "u": "https://www.statehouse.gov.zm/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.mfa.gov.zm/"
+        }
+      }
+    ],
+    "zw": [
+      {
+        "role": "Президент (глава государства и правительства)",
+        "name": "Эммерсон Мнангагва",
+        "asOf": "2026-11-27",
+        "status": "verified",
+        "source": {
+          "t": "Office of the President",
+          "u": "https://www.zim.gov.zw/"
+        }
+      },
+      {
+        "role": "Министр иностранных дел",
+        "name": null,
+        "asOf": null,
+        "status": "review",
+        "source": {
+          "t": "MFA",
+          "u": "https://www.zimfa.gov.zw/"
+        }
+      }
+    ]
+  }
+}

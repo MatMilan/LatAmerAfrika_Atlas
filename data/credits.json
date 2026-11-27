@@ -1,0 +1,3141 @@
+{
+  "generatedAt": "2026-11-27T15:49:41.508Z",
+  "items": [
+    {
+      "file": "assets/media/br-flag.svg",
+      "kind": "flag",
+      "country": "br",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+      "license": "Public domain",
+      "artist": "Raimundo Teixeira Mendes"
+    },
+    {
+      "file": "assets/media/br-coat.png",
+      "kind": "coat",
+      "country": "br",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Brazil.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/pt-flag.svg",
+      "kind": "flag",
+      "country": "pt",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
+      "license": "Public domain",
+      "artist": "Original: Columbano Bordalo Pinheiro (1910; generic design) Vector: Vítor Luís Rodrigues; António Martins-Tuválkin (2004; this specific vector set: see sources)"
+    },
+    {
+      "file": "assets/media/pt-coat.png",
+      "kind": "coat",
+      "country": "pt",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Portugal.svg",
+      "license": "Public domain",
+      "artist": "Tonyjeff, based on national symbol"
+    },
+    {
+      "file": "assets/media/ao-flag.svg",
+      "kind": "flag",
+      "country": "ao",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg",
+      "license": "Public domain",
+      "artist": "Original: Henrique de Carvalho Santos Vector: SKopp"
+    },
+    {
+      "file": "assets/media/ao-coat.png",
+      "kind": "coat",
+      "country": "ao",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Angola.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/mz-flag.svg",
+      "kind": "flag",
+      "country": "mz",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mozambique.svg",
+      "license": "Public domain",
+      "artist": "FRELIMO"
+    },
+    {
+      "file": "assets/media/mz-coat.png",
+      "kind": "coat",
+      "country": "mz",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Mozambique.svg",
+      "license": "CC0",
+      "artist": "Jam123"
+    },
+    {
+      "file": "assets/media/cv-flag.svg",
+      "kind": "flag",
+      "country": "cv",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cape_Verde_(3-2).svg",
+      "license": "Public domain",
+      "artist": "Original: Pedro Gregório Vector: SKopp"
+    },
+    {
+      "file": "assets/media/cv-coat.png",
+      "kind": "coat",
+      "country": "cv",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cape_Verde.svg",
+      "license": "Public domain",
+      "artist": "Tonyjeff, based on national symbol, with the help of Waldir."
+    },
+    {
+      "file": "assets/media/gw-flag.svg",
+      "kind": "flag",
+      "country": "gw",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea-Bissau.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/gw-coat.png",
+      "kind": "coat",
+      "country": "gw",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Guinea-Bissau.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "DzWiki"
+    },
+    {
+      "file": "assets/media/st-flag.svg",
+      "kind": "flag",
+      "country": "st",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/st-coat.png",
+      "kind": "coat",
+      "country": "st",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Josedar"
+    },
+    {
+      "file": "assets/media/gq-flag.svg",
+      "kind": "flag",
+      "country": "gq",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Equatorial_Guinea.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/gq-coat.png",
+      "kind": "coat",
+      "country": "gq",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Equatorial_Guinea.svg",
+      "license": "Public domain",
+      "artist": "Szczepan dyskusja Mail 08:10, 2 April 2007 (UTC)"
+    },
+    {
+      "file": "assets/media/tl-flag.svg",
+      "kind": "flag",
+      "country": "tl",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg",
+      "license": "Public domain",
+      "artist": "See File history, below, for details."
+    },
+    {
+      "file": "assets/media/tl-coat.png",
+      "kind": "coat",
+      "country": "tl",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_East_Timor.svg",
+      "license": "Public domain",
+      "artist": "en:User:Vino4u"
+    },
+    {
+      "file": "assets/media/ar-flag.svg",
+      "kind": "flag",
+      "country": "ar",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+      "license": "Public domain",
+      "artist": "Manuel Belgrano"
+    },
+    {
+      "file": "assets/media/ar-coat.png",
+      "kind": "coat",
+      "country": "ar",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Argentina.svg",
+      "license": "Public domain",
+      "artist": "Dexxter, based on the official National Symbol and on the before work by Tonyjeff. The sun was extracted from File:Sol de Mayo-Bandera de Argentina.svg, created by the user Barcex."
+    },
+    {
+      "file": "assets/media/cl-flag.svg",
+      "kind": "flag",
+      "country": "cl",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg",
+      "license": "Public domain",
+      "artist": "See file history below for details."
+    },
+    {
+      "file": "assets/media/cl-coat.png",
+      "kind": "coat",
+      "country": "cl",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chile.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/pe-flag.svg",
+      "kind": "flag",
+      "country": "pe",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg",
+      "license": "Public domain",
+      "artist": "David Benbennick"
+    },
+    {
+      "file": "assets/media/pe-coat.png",
+      "kind": "coat",
+      "country": "pe",
+      "source": "https://commons.wikimedia.org/wiki/File:Escudo_de_armas_del_Per%C3%BA.svg",
+      "license": "Public domain",
+      "artist": "Own work"
+    },
+    {
+      "file": "assets/media/co-flag.svg",
+      "kind": "flag",
+      "country": "co",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/co-coat.png",
+      "kind": "coat",
+      "country": "co",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Colombia.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/ec-flag.svg",
+      "kind": "flag",
+      "country": "ec",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg",
+      "license": "Public domain",
+      "artist": "President of the Republic of Ecuador, first uploaded by Denelson83 as Flag of Ecuador.svg, modifications by Husunqu, Zscout370"
+    },
+    {
+      "file": "assets/media/ec-coat.png",
+      "kind": "coat",
+      "country": "ec",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ecuador.svg",
+      "license": "CC0",
+      "artist": "Ysangkok and others"
+    },
+    {
+      "file": "assets/media/bo-flag.svg",
+      "kind": "flag",
+      "country": "bo",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg",
+      "license": "Public domain",
+      "artist": "See file history' below for details."
+    },
+    {
+      "file": "assets/media/bo-coat.png",
+      "kind": "coat",
+      "country": "bo",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Bolivia.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/py-flag.svg",
+      "kind": "flag",
+      "country": "py",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Paraguay.svg",
+      "license": "Public domain",
+      "artist": "Republica del Paraguay"
+    },
+    {
+      "file": "assets/media/py-coat.png",
+      "kind": "coat",
+      "country": "py",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Paraguay.svg",
+      "license": "Public domain",
+      "artist": "Original: User:Ysangkok"
+    },
+    {
+      "file": "assets/media/uy-flag.svg",
+      "kind": "flag",
+      "country": "uy",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/uy-coat.png",
+      "kind": "coat",
+      "country": "uy",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Uruguay.svg",
+      "license": "Public domain",
+      "artist": "Unknown (original 1829 emblem)User:Tatoute (SVG file)"
+    },
+    {
+      "file": "assets/media/ve-flag.svg",
+      "kind": "flag",
+      "country": "ve",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg",
+      "license": "Public domain",
+      "artist": "Various, see File history below for details."
+    },
+    {
+      "file": "assets/media/ve-coat.png",
+      "kind": "coat",
+      "country": "ve",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Venezuela.svg",
+      "license": "Public domain",
+      "artist": "Various, see File history below for details."
+    },
+    {
+      "file": "assets/media/gy-flag.svg",
+      "kind": "flag",
+      "country": "gy",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guyana.svg",
+      "license": "Public domain",
+      "artist": "Whitney Smith"
+    },
+    {
+      "file": "assets/media/gy-coat.png",
+      "kind": "coat",
+      "country": "gy",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guyana.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Sodacan"
+    },
+    {
+      "file": "assets/media/sr-flag.svg",
+      "kind": "flag",
+      "country": "sr",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/sr-coat.png",
+      "kind": "coat",
+      "country": "sr",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Suriname.svg",
+      "license": "Public domain",
+      "artist": "Coat_of_arms_of_Suriname.png: Brokopondo derivative work: Completefailure (talk)"
+    },
+    {
+      "file": "assets/media/mx-flag.svg",
+      "kind": "flag",
+      "country": "mx",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+      "license": "Public domain",
+      "artist": "Omar Alejandro Covarrubias Neri, 9 April 2006. Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel Gabino Villascán."
+    },
+    {
+      "file": "assets/media/mx-coat.png",
+      "kind": "coat",
+      "country": "mx",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Mexico.svg",
+      "license": "Public domain",
+      "artist": "Omar Alejandro Covarrubias Neri based on the arms by Francisco Eppens Helguera (1968) and Juan Manuel Gabino Villascán."
+    },
+    {
+      "file": "assets/media/bz-flag.svg",
+      "kind": "flag",
+      "country": "bz",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belize.svg",
+      "license": "Public domain",
+      "artist": "Caleb Moore"
+    },
+    {
+      "file": "assets/media/bz-coat.png",
+      "kind": "coat",
+      "country": "bz",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Belize.svg",
+      "license": "Public domain",
+      "artist": "Original by Caleb Moore Extracted by Himasaram"
+    },
+    {
+      "file": "assets/media/gt-flag.svg",
+      "kind": "flag",
+      "country": "gt",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guatemala.svg",
+      "license": "Public domain",
+      "artist": "K21edgo"
+    },
+    {
+      "file": "assets/media/gt-coat.png",
+      "kind": "coat",
+      "country": "gt",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guatemala.svg",
+      "license": "Public domain",
+      "artist": "User:K21edgo"
+    },
+    {
+      "file": "assets/media/hn-flag.svg",
+      "kind": "flag",
+      "country": "hn",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Honduras_(1949%E2%80%932022,_2026%E2%80%93present).svg",
+      "license": "Public domain",
+      "artist": "Kes47"
+    },
+    {
+      "file": "assets/media/hn-coat.png",
+      "kind": "coat",
+      "country": "hn",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Honduras.svg",
+      "license": "Public domain",
+      "artist": "Kes47"
+    },
+    {
+      "file": "assets/media/sv-flag.svg",
+      "kind": "flag",
+      "country": "sv",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_El_Salvador.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/sv-coat.png",
+      "kind": "coat",
+      "country": "sv",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_El_Salvador.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/ni-flag.svg",
+      "kind": "flag",
+      "country": "ni",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nicaragua.svg",
+      "license": "Public domain",
+      "artist": "C records"
+    },
+    {
+      "file": "assets/media/ni-coat.png",
+      "kind": "coat",
+      "country": "ni",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Nicaragua.svg",
+      "license": "Attribution",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/cr-flag.svg",
+      "kind": "flag",
+      "country": "cr",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/cr-coat.png",
+      "kind": "coat",
+      "country": "cr",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Costa_Rica.svg",
+      "license": "Public domain",
+      "artist": "original from xrmap flag collection 2.9, HansenBCN"
+    },
+    {
+      "file": "assets/media/pa-flag.svg",
+      "kind": "flag",
+      "country": "pa",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg",
+      "license": "Public domain",
+      "artist": "Zscout370 et al."
+    },
+    {
+      "file": "assets/media/pa-coat.png",
+      "kind": "coat",
+      "country": "pa",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Panama.svg",
+      "license": "Public domain",
+      "artist": "Milenioscuro"
+    },
+    {
+      "file": "assets/media/cu-flag.svg",
+      "kind": "flag",
+      "country": "cu",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg",
+      "license": "Public domain",
+      "artist": "Miguel Teurbe Tolón and Narciso López"
+    },
+    {
+      "file": "assets/media/cu-coat.png",
+      "kind": "coat",
+      "country": "cu",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cuba.svg",
+      "license": "Public domain",
+      "artist": "Miguel Teurbe Tolón"
+    },
+    {
+      "file": "assets/media/ht-flag.svg",
+      "kind": "flag",
+      "country": "ht",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg",
+      "license": "Public domain",
+      "artist": "(colours and size changes of the now deleted versions) Madden, Vzb83, Denelson83, Chanheigeorge, Zscout370 and Nightstallion Coat of arms :Lokal_Profil and Myriam Thyes"
+    },
+    {
+      "file": "assets/media/ht-coat.png",
+      "kind": "coat",
+      "country": "ht",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Haiti.svg",
+      "license": "Public domain",
+      "artist": "Lokal_Profil and Myriam Thyes"
+    },
+    {
+      "file": "assets/media/do-flag.svg",
+      "kind": "flag",
+      "country": "do",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Dominican_Republic.svg",
+      "license": "Public domain",
+      "artist": "Juan Pablo Duarte"
+    },
+    {
+      "file": "assets/media/do-coat.png",
+      "kind": "coat",
+      "country": "do",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Dominican_Republic.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/jm-flag.svg",
+      "kind": "flag",
+      "country": "jm",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg",
+      "license": "Public domain",
+      "artist": "The SVG code is valid. This vector image was created with Inkscape by SKopp, and then manually edited by Zscout370, Madden and others."
+    },
+    {
+      "file": "assets/media/jm-coat.png",
+      "kind": "coat",
+      "country": "jm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Jamaica.svg",
+      "license": "Public domain",
+      "artist": "William Sancroft"
+    },
+    {
+      "file": "assets/media/tt-flag.svg",
+      "kind": "flag",
+      "country": "tt",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg",
+      "license": "Public domain",
+      "artist": "See File history, below, for details."
+    },
+    {
+      "file": "assets/media/tt-coat.png",
+      "kind": "coat",
+      "country": "tt",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Trinidad_and_Tobago_(2025).svg",
+      "license": "CC BY 4.0",
+      "artist": "BaronJaguar"
+    },
+    {
+      "file": "assets/media/bs-flag.svg",
+      "kind": "flag",
+      "country": "bs",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg",
+      "license": "Public domain",
+      "artist": "Government of Bahamas"
+    },
+    {
+      "file": "assets/media/bs-coat.png",
+      "kind": "coat",
+      "country": "bs",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Bahamas.svg",
+      "license": "Public domain",
+      "artist": "Autor of SVG image: Ivangricenko"
+    },
+    {
+      "file": "assets/media/bb-flag.svg",
+      "kind": "flag",
+      "country": "bb",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg",
+      "license": "Public domain",
+      "artist": "User:Denelson83"
+    },
+    {
+      "file": "assets/media/bb-coat.png",
+      "kind": "coat",
+      "country": "bb",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Barbados.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Tinynanorobots"
+    },
+    {
+      "file": "assets/media/ag-flag.svg",
+      "kind": "flag",
+      "country": "ag",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg",
+      "license": "Public domain",
+      "artist": "Original: Sir Reginald Samuel Vector: David Benbennick"
+    },
+    {
+      "file": "assets/media/ag-coat.png",
+      "kind": "coat",
+      "country": "ag",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Antigua_and_Barbuda.svg",
+      "license": "Public domain",
+      "artist": "LadyofHats, based on a bitmap by Ralf Hartemink"
+    },
+    {
+      "file": "assets/media/dm-flag.svg",
+      "kind": "flag",
+      "country": "dm",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg",
+      "license": "Public domain",
+      "artist": "Alwin Bully"
+    },
+    {
+      "file": "assets/media/dm-coat.png",
+      "kind": "coat",
+      "country": "dm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Dominica.svg",
+      "license": "Attribution",
+      "artist": "See File History, below, for details."
+    },
+    {
+      "file": "assets/media/gd-flag.svg",
+      "kind": "flag",
+      "country": "gd",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg",
+      "license": "Public domain",
+      "artist": "See file history below for details."
+    },
+    {
+      "file": "assets/media/gd-coat.png",
+      "kind": "coat",
+      "country": "gd",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Grenada.svg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sodacan"
+    },
+    {
+      "file": "assets/media/kn-flag.svg",
+      "kind": "flag",
+      "country": "kn",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg",
+      "license": "Public domain",
+      "artist": "Edrice Lewis"
+    },
+    {
+      "file": "assets/media/kn-coat.png",
+      "kind": "coat",
+      "country": "kn",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Saint_Kitts_and_Nevis.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Coat_of_arms_of_Saint_Kitts_and_Nevis_1983_variant.png: Original uploader was at de.wikipedia Coat_of_arms_of_Saint_Kitts_and_Nevis_1983.svg: derivative work: Snubcube (talk)"
+    },
+    {
+      "file": "assets/media/lc-flag.svg",
+      "kind": "flag",
+      "country": "lc",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg",
+      "license": "Public domain",
+      "artist": "Dunstan St Omer"
+    },
+    {
+      "file": "assets/media/lc-coat.png",
+      "kind": "coat",
+      "country": "lc",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Saint_Lucia.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Diafora"
+    },
+    {
+      "file": "assets/media/vc-flag.svg",
+      "kind": "flag",
+      "country": "vc",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg",
+      "license": "Public domain",
+      "artist": "No machine-readable author provided. SKopp assumed (based on copyright claims)."
+    },
+    {
+      "file": "assets/media/vc-coat.png",
+      "kind": "coat",
+      "country": "vc",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Saint_Vincent_and_the_Grenadines.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Prez001"
+    },
+    {
+      "file": "assets/media/pr-flag.svg",
+      "kind": "flag",
+      "country": "pr",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg",
+      "license": "Public domain",
+      "artist": "Original: Unknown Vector: Cerejota"
+    },
+    {
+      "file": "assets/media/pr-coat.png",
+      "kind": "coat",
+      "country": "pr",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Puerto_Rico.svg",
+      "license": "Public domain",
+      "artist": "Escudo de Puerto Rico 1.svg: HansenBCNquiero saber n amor él. Escudos dé puerto derivative work: Fry1989 21:25, 27 January 2011 (UTC)"
+    },
+    {
+      "file": "assets/media/vi-flag.svg",
+      "kind": "flag",
+      "country": "vi",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_Virgin_Islands.svg",
+      "license": "Public domain",
+      "artist": "Percival Wilson Sparks. sparksfamilyassn.org. Retrieved on 2026-05-26."
+    },
+    {
+      "file": "assets/media/vi-coat.png",
+      "kind": "coat",
+      "country": "vi",
+      "source": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Virgin_Islands.svg",
+      "license": "Public domain",
+      "artist": "Benedikt Thorolfsson (Versions 1-4)"
+    },
+    {
+      "file": "assets/media/vg-flag.svg",
+      "kind": "flag",
+      "country": "vg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_British_Virgin_Islands.svg",
+      "license": "Public domain",
+      "artist": "No machine-readable author provided. Dbenbenn assumed (based on copyright claims)."
+    },
+    {
+      "file": "assets/media/vg-coat.png",
+      "kind": "coat",
+      "country": "vg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_British_Virgin_Islands.svg",
+      "license": "CC0",
+      "artist": "Tobias Jakobs"
+    },
+    {
+      "file": "assets/media/mq-flag.svg",
+      "kind": "flag",
+      "country": "mq",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag-of-Martinique.svg",
+      "license": "Public domain",
+      "artist": "User:MapGrid/User:HapHaxion/User:Femfem5/User:Triton, based on work by User:Carport"
+    },
+    {
+      "file": "assets/media/mq-coat.png",
+      "kind": "coat",
+      "country": "mq",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Martinique.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/gp-flag.svg",
+      "kind": "flag",
+      "country": "gp",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+      "license": "Public domain",
+      "artist": "Original: Unknown Vector: SKopp"
+    },
+    {
+      "file": "assets/media/gp-coat.png",
+      "kind": "coat",
+      "country": "gp",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guadeloupe.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Brieg"
+    },
+    {
+      "file": "assets/media/ms-flag.svg",
+      "kind": "flag",
+      "country": "ms",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Montserrat.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/ms-coat.png",
+      "kind": "coat",
+      "country": "ms",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Montserrat.svg",
+      "license": "Public domain",
+      "artist": "User:Escondites"
+    },
+    {
+      "file": "assets/media/dz-flag.svg",
+      "kind": "flag",
+      "country": "dz",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg",
+      "license": "Public domain",
+      "artist": "Original: National Liberation Front of Algeria Vector: SKopp"
+    },
+    {
+      "file": "assets/media/dz-coat.png",
+      "kind": "coat",
+      "country": "dz",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Algeria.svg",
+      "license": "Public domain",
+      "artist": "وزارة الطاقة الجزائرية"
+    },
+    {
+      "file": "assets/media/eg-flag.svg",
+      "kind": "flag",
+      "country": "eg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/eg-coat.png",
+      "kind": "coat",
+      "country": "eg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Egypt.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/ly-flag.svg",
+      "kind": "flag",
+      "country": "ly",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+      "license": "Public domain",
+      "artist": "Various The SVG code is valid. This vector image was created with a text editor."
+    },
+    {
+      "file": "assets/media/ly-coat.png",
+      "kind": "coat",
+      "country": "ly",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Libya.svg",
+      "license": "CC0",
+      "artist": "Salafi Call in Al-Ajaylat"
+    },
+    {
+      "file": "assets/media/ma-flag.svg",
+      "kind": "flag",
+      "country": "ma",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+      "license": "Public domain",
+      "artist": "Denelson83, Zscout370"
+    },
+    {
+      "file": "assets/media/ma-coat.png",
+      "kind": "coat",
+      "country": "ma",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Morocco.svg",
+      "license": "Public domain",
+      "artist": "Government of Morocco"
+    },
+    {
+      "file": "assets/media/sd-flag.svg",
+      "kind": "flag",
+      "country": "sd",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/sd-coat.png",
+      "kind": "coat",
+      "country": "sd",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Sudan.svg",
+      "license": "Public domain",
+      "artist": "Thommy"
+    },
+    {
+      "file": "assets/media/tn-flag.svg",
+      "kind": "flag",
+      "country": "tn",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg",
+      "license": "Public domain",
+      "artist": "Various Wikimedia Commons' contributors"
+    },
+    {
+      "file": "assets/media/tn-coat.png",
+      "kind": "coat",
+      "country": "tn",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tunisia.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "FXXX"
+    },
+    {
+      "file": "assets/media/bw-flag.svg",
+      "kind": "flag",
+      "country": "bw",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg",
+      "license": "Public domain",
+      "artist": "SKopp, Gabbe, Madden"
+    },
+    {
+      "file": "assets/media/bw-coat.png",
+      "kind": "coat",
+      "country": "bw",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Botswana.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/ls-flag.svg",
+      "kind": "flag",
+      "country": "ls",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Lesotho.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/ls-coat.png",
+      "kind": "coat",
+      "country": "ls",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Lesotho.svg",
+      "license": "Public domain",
+      "artist": "Vectorised by user:Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/na-flag.svg",
+      "kind": "flag",
+      "country": "na",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg",
+      "license": "Public domain",
+      "artist": "SVG by Vzb83~commonswiki et al."
+    },
+    {
+      "file": "assets/media/na-coat.png",
+      "kind": "coat",
+      "country": "na",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Namibia.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/sz-flag.svg",
+      "kind": "flag",
+      "country": "sz",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eswatini.svg",
+      "license": "Public domain",
+      "artist": "Sobhuza II"
+    },
+    {
+      "file": "assets/media/sz-coat.png",
+      "kind": "coat",
+      "country": "sz",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Eswatini.svg",
+      "license": "Public domain",
+      "artist": "RoyFocker 12"
+    },
+    {
+      "file": "assets/media/za-flag.svg",
+      "kind": "flag",
+      "country": "za",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+      "license": "Public domain",
+      "artist": "Flag design by Frederick Brownell, image by Wikimedia Commons users"
+    },
+    {
+      "file": "assets/media/za-coat.png",
+      "kind": "coat",
+      "country": "za",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_South_Africa_(heraldic).svg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Echando una mano"
+    },
+    {
+      "file": "assets/media/bj-flag.svg",
+      "kind": "flag",
+      "country": "bj",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Benin.svg",
+      "license": "Public domain",
+      "artist": "Drawn by User:SKopp, rewritten by User:Gabbe"
+    },
+    {
+      "file": "assets/media/bj-coat.png",
+      "kind": "coat",
+      "country": "bj",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Benin.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Tinynanorobots, Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/bf-flag.svg",
+      "kind": "flag",
+      "country": "bf",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burkina_Faso.svg",
+      "license": "Public domain",
+      "artist": "Drawn by SKopp, rewritten by Gabbe and Андрей Перцев"
+    },
+    {
+      "file": "assets/media/bf-coat.png",
+      "kind": "coat",
+      "country": "bf",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Burkina_Faso_(1997%E2%80%932025).svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "F l a n k e r"
+    },
+    {
+      "file": "assets/media/ci-flag.svg",
+      "kind": "flag",
+      "country": "ci",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_C%C3%B4te_d%27Ivoire.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/ci-coat.png",
+      "kind": "coat",
+      "country": "ci",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ivory_Coast.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Prez001"
+    },
+    {
+      "file": "assets/media/gm-flag.svg",
+      "kind": "flag",
+      "country": "gm",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg",
+      "license": "Public domain",
+      "artist": "Vzb83 iThe source code of the previous SVG was invalid due to 39 errors."
+    },
+    {
+      "file": "assets/media/gm-coat.png",
+      "kind": "coat",
+      "country": "gm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_The_Gambia.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Original design by Nicholas Potin, vectorised by user:Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/gh-flag.svg",
+      "kind": "flag",
+      "country": "gh",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg",
+      "license": "Public domain",
+      "artist": "Theodosia Okoh"
+    },
+    {
+      "file": "assets/media/gh-coat.png",
+      "kind": "coat",
+      "country": "gh",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Ghana.svg",
+      "license": "Public domain",
+      "artist": "Sodacan"
+    },
+    {
+      "file": "assets/media/gn-flag.svg",
+      "kind": "flag",
+      "country": "gn",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Guinea.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/gn-coat.png",
+      "kind": "coat",
+      "country": "gn",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Guinea.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Turn685"
+    },
+    {
+      "file": "assets/media/lr-flag.svg",
+      "kind": "flag",
+      "country": "lr",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Liberia.svg",
+      "license": "Public domain",
+      "artist": "Government of Liberia"
+    },
+    {
+      "file": "assets/media/lr-coat.png",
+      "kind": "coat",
+      "country": "lr",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Liberia.svg",
+      "license": "Public domain",
+      "artist": "FXXX"
+    },
+    {
+      "file": "assets/media/ml-flag.svg",
+      "kind": "flag",
+      "country": "ml",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mali.svg",
+      "license": "Public domain",
+      "artist": "SKopp"
+    },
+    {
+      "file": "assets/media/ml-coat.png",
+      "kind": "coat",
+      "country": "ml",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Mali.svg",
+      "license": "Public domain",
+      "artist": "UnknownUnknown , vectorized by Perhelion"
+    },
+    {
+      "file": "assets/media/mr-flag.svg",
+      "kind": "flag",
+      "country": "mr",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritania.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/mr-coat.png",
+      "kind": "coat",
+      "country": "mr",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Seal_of_Mauritania.svg",
+      "license": "Public domain",
+      "artist": "Jelloud Najem"
+    },
+    {
+      "file": "assets/media/ne-flag.svg",
+      "kind": "flag",
+      "country": "ne",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Niger.svg",
+      "license": "Public domain",
+      "artist": "Made by: Philippe Verdy User:verdy_p, see also fr:Utilisateur:verdy_p."
+    },
+    {
+      "file": "assets/media/ne-coat.png",
+      "kind": "coat",
+      "country": "ne",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Niger.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Pbroks13 (talk)"
+    },
+    {
+      "file": "assets/media/ng-flag.svg",
+      "kind": "flag",
+      "country": "ng",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg",
+      "license": "Public domain",
+      "artist": "Jon Harald Søby."
+    },
+    {
+      "file": "assets/media/ng-coat.png",
+      "kind": "coat",
+      "country": "ng",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Nigeria.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Lumia1234"
+    },
+    {
+      "file": "assets/media/sn-flag.svg",
+      "kind": "flag",
+      "country": "sn",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg",
+      "license": "Public domain",
+      "artist": "Original upload by Nightstallion"
+    },
+    {
+      "file": "assets/media/sn-coat.png",
+      "kind": "coat",
+      "country": "sn",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Senegal.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/sl-flag.svg",
+      "kind": "flag",
+      "country": "sl",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sierra_Leone.svg",
+      "license": "Public domain",
+      "artist": "Zscout370"
+    },
+    {
+      "file": "assets/media/sl-coat.png",
+      "kind": "coat",
+      "country": "sl",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Sierra_Leone.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Lion héraldique.svg - Bluebear2 Heraldique meuble lion passant.svg - Rinaldum, S@m, Zigeuner Coat of arms of Haiti (1964-1986).svg - Thommy9 derivative work: Yuma"
+    },
+    {
+      "file": "assets/media/tg-flag.svg",
+      "kind": "flag",
+      "country": "tg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/tg-coat.png",
+      "kind": "coat",
+      "country": "tg",
+      "source": "https://commons.wikimedia.org/wiki/File:Armoiries_du_Togo.svg",
+      "license": "CC BY-SA 4.0",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/cm-flag.svg",
+      "kind": "flag",
+      "country": "cm",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg",
+      "license": "Public domain",
+      "artist": "(of code) -xfi-"
+    },
+    {
+      "file": "assets/media/cm-coat.png",
+      "kind": "coat",
+      "country": "cm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cameroon.svg",
+      "license": "Public domain",
+      "artist": "Original: Unknown author Vector: Connormah"
+    },
+    {
+      "file": "assets/media/cf-flag.svg",
+      "kind": "flag",
+      "country": "cf",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Central_African_Republic.svg",
+      "license": "Public domain",
+      "artist": "Barthélemy Boganda"
+    },
+    {
+      "file": "assets/media/cf-coat.png",
+      "kind": "coat",
+      "country": "cf",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Central_African_Republic.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/td-flag.svg",
+      "kind": "flag",
+      "country": "td",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chad.svg",
+      "license": "Public domain",
+      "artist": "SKopp &amp; others (see upload log)"
+    },
+    {
+      "file": "assets/media/td-coat.png",
+      "kind": "coat",
+      "country": "td",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Chad.svg",
+      "license": "CC BY 3.0",
+      "artist": "Milenioscuro"
+    },
+    {
+      "file": "assets/media/cg-flag.svg",
+      "kind": "flag",
+      "country": "cg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/cg-coat.png",
+      "kind": "coat",
+      "country": "cg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Republic_of_the_Congo.svg",
+      "license": "Public domain",
+      "artist": "Original: Louis Mühlemann Vector: Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/cd-flag.svg",
+      "kind": "flag",
+      "country": "cd",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+      "license": "Public domain",
+      "artist": "Nightstallion"
+    },
+    {
+      "file": "assets/media/cd-coat.png",
+      "kind": "coat",
+      "country": "cd",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Democratic_Republic_of_the_Congo_(grey_spear).svg",
+      "license": "Public domain",
+      "artist": "Vectorised by user:Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/ga-flag.svg",
+      "kind": "flag",
+      "country": "ga",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Gabon.svg",
+      "license": "Public domain",
+      "artist": "Léon Augé and Pierre Claver Eyeghe"
+    },
+    {
+      "file": "assets/media/ga-coat.png",
+      "kind": "coat",
+      "country": "ga",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Gabon.svg",
+      "license": "Public domain",
+      "artist": "Original by Louis Mühlemann, vectorised by user:Fenn-O-maniC"
+    },
+    {
+      "file": "assets/media/km-flag.svg",
+      "kind": "flag",
+      "country": "km",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Comoros.svg",
+      "license": "Public domain",
+      "artist": "Original: Comoros; Vector: see file history"
+    },
+    {
+      "file": "assets/media/dj-flag.svg",
+      "kind": "flag",
+      "country": "dj",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Djibouti.svg",
+      "license": "Public domain",
+      "artist": "Unknown authorUnknown author"
+    },
+    {
+      "file": "assets/media/dj-coat.png",
+      "kind": "coat",
+      "country": "dj",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Djibouti.svg",
+      "license": "Public domain",
+      "artist": "Zscout370 at English Wikipedia"
+    },
+    {
+      "file": "assets/media/mg-flag.svg",
+      "kind": "flag",
+      "country": "mg",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/mg-coat.png",
+      "kind": "coat",
+      "country": "mg",
+      "source": "https://commons.wikimedia.org/wiki/File:Seal_of_Madagascar.svg",
+      "license": "Public domain",
+      "artist": "Ndriana"
+    },
+    {
+      "file": "assets/media/mu-flag.svg",
+      "kind": "flag",
+      "country": "mu",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mauritius.svg",
+      "license": "Public domain",
+      "artist": "Zscout370"
+    },
+    {
+      "file": "assets/media/mu-coat.png",
+      "kind": "coat",
+      "country": "mu",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Mauritius.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "User:Escondites"
+    },
+    {
+      "file": "assets/media/sc-flag.svg",
+      "kind": "flag",
+      "country": "sc",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+      "license": "Public domain",
+      "artist": "User:Vxb83"
+    },
+    {
+      "file": "assets/media/sc-coat.png",
+      "kind": "coat",
+      "country": "sc",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Seychelles.svg",
+      "license": "Public domain",
+      "artist": "Sodacan iThe source code of this SVG is valid. This vector image was created with Inkscape by v ."
+    },
+    {
+      "file": "assets/media/so-flag.svg",
+      "kind": "flag",
+      "country": "so",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg",
+      "license": "Public domain",
+      "artist": "see upload history"
+    },
+    {
+      "file": "assets/media/so-coat.png",
+      "kind": "coat",
+      "country": "so",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Somalia.svg",
+      "license": "Public domain",
+      "artist": "Thommy"
+    },
+    {
+      "file": "assets/media/er-flag.svg",
+      "kind": "flag",
+      "country": "er",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg",
+      "license": "Public domain",
+      "artist": "Unknown authorUnknown author"
+    },
+    {
+      "file": "assets/media/et-flag.svg",
+      "kind": "flag",
+      "country": "et",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg",
+      "license": "Public domain",
+      "artist": "Drawn by User:SKopp"
+    },
+    {
+      "file": "assets/media/et-coat.png",
+      "kind": "coat",
+      "country": "et",
+      "source": "https://commons.wikimedia.org/wiki/File:Emblem_of_Ethiopia.svg",
+      "license": "Public domain",
+      "artist": "IvY88"
+    },
+    {
+      "file": "assets/media/bi-flag.svg",
+      "kind": "flag",
+      "country": "bi",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/bi-coat.png",
+      "kind": "coat",
+      "country": "bi",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Burundi.svg",
+      "license": "Public domain",
+      "artist": "Tonyjeff, based on national symbol."
+    },
+    {
+      "file": "assets/media/ke-flag.svg",
+      "kind": "flag",
+      "country": "ke",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "license": "Public domain",
+      "artist": "User:Pumbaa80"
+    },
+    {
+      "file": "assets/media/ke-coat.png",
+      "kind": "coat",
+      "country": "ke",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Kenya_(Official).svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Ashiriz"
+    },
+    {
+      "file": "assets/media/mw-flag.svg",
+      "kind": "flag",
+      "country": "mw",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Malawi.svg",
+      "license": "Public domain",
+      "artist": "Original: Unknown author Vector: Achim1999"
+    },
+    {
+      "file": "assets/media/mw-coat.png",
+      "kind": "coat",
+      "country": "mw",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Malawi.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Sodacan"
+    },
+    {
+      "file": "assets/media/rw-flag.svg",
+      "kind": "flag",
+      "country": "rw",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg",
+      "license": "Public domain",
+      "artist": "Original: Unknown Vector: Zscout370"
+    },
+    {
+      "file": "assets/media/rw-coat.png",
+      "kind": "coat",
+      "country": "rw",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Rwanda.svg",
+      "license": "Public domain",
+      "artist": "FischX and Zscout370"
+    },
+    {
+      "file": "assets/media/tz-flag.svg",
+      "kind": "flag",
+      "country": "tz",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg",
+      "license": "Public domain",
+      "artist": "автор не указан"
+    },
+    {
+      "file": "assets/media/tz-coat.png",
+      "kind": "coat",
+      "country": "tz",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Tanzania.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "FischX"
+    },
+    {
+      "file": "assets/media/ug-flag.svg",
+      "kind": "flag",
+      "country": "ug",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg",
+      "license": "Public domain",
+      "artist": "tobias"
+    },
+    {
+      "file": "assets/media/ug-coat.png",
+      "kind": "coat",
+      "country": "ug",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Uganda.svg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Sodacan"
+    },
+    {
+      "file": "assets/media/ss-flag.svg",
+      "kind": "flag",
+      "country": "ss",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Sudan.svg",
+      "license": "Public domain",
+      "artist": "Achim1999"
+    },
+    {
+      "file": "assets/media/ss-coat.png",
+      "kind": "coat",
+      "country": "ss",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_South_Sudan.svg",
+      "license": "Public domain",
+      "artist": "Unknown authorUnknown author"
+    },
+    {
+      "file": "assets/media/zm-flag.svg",
+      "kind": "flag",
+      "country": "zm",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg",
+      "license": "Public domain",
+      "artist": "Gabriel Ellison"
+    },
+    {
+      "file": "assets/media/zm-coat.png",
+      "kind": "coat",
+      "country": "zm",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Zambia.svg",
+      "license": "Public domain",
+      "artist": "FXXX"
+    },
+    {
+      "file": "assets/media/zw-flag.svg",
+      "kind": "flag",
+      "country": "zw",
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg",
+      "license": "Public domain",
+      "artist": "See File history below for details."
+    },
+    {
+      "file": "assets/media/zw-coat.png",
+      "kind": "coat",
+      "country": "zw",
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Zimbabwe.svg",
+      "license": "Public domain",
+      "artist": "FischX, Meul"
+    },
+    {
+      "file": "assets/media/place-br-cristo.jpg",
+      "kind": "place",
+      "id": "br-cristo",
+      "source": "https://en.wikipedia.org/wiki/Christ%20the%20Redeemer%20(statue)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+    },
+    {
+      "file": "assets/media/place-br-iguacu.jpg",
+      "kind": "place",
+      "id": "br-iguacu",
+      "source": "https://en.wikipedia.org/wiki/Iguazu%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg"
+    },
+    {
+      "file": "assets/media/place-br-lencois.jpg",
+      "kind": "place",
+      "id": "br-lencois",
+      "source": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is%20Maranhenses%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lençóis_Maranhenses_2018.jpg"
+    },
+    {
+      "file": "assets/media/place-br-pantanal.jpg",
+      "kind": "place",
+      "id": "br-pantanal",
+      "source": "https://en.wikipedia.org/wiki/Pantanal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Pantanal,_south-central_South_America_5170.jpg"
+    },
+    {
+      "file": "assets/media/place-pt-belem.jpg",
+      "kind": "place",
+      "id": "pt-belem",
+      "source": "https://en.wikipedia.org/wiki/Bel%C3%A9m%20Tower",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Torre_Belém_April_2009-4a.jpg"
+    },
+    {
+      "file": "assets/media/place-pt-pena.jpg",
+      "kind": "place",
+      "id": "pt-pena",
+      "source": "https://en.wikipedia.org/wiki/Pena%20Palace",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Sintra_-_Palacio_da_Pena_(20332995770).jpg"
+    },
+    {
+      "file": "assets/media/place-pt-douro.jpg",
+      "kind": "place",
+      "id": "pt-douro",
+      "source": "https://en.wikipedia.org/wiki/Douro",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Rio_Douro_-_Portugal_(32615481975)_(cropped).jpg"
+    },
+    {
+      "file": "assets/media/place-pt-alfama.jpg",
+      "kind": "place",
+      "id": "pt-alfama",
+      "source": "https://en.wikipedia.org/wiki/Alfama",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lisbon_alfalma.jpg"
+    },
+    {
+      "file": "assets/media/place-ao-kalandula.jpg",
+      "kind": "place",
+      "id": "ao-kalandula",
+      "source": "https://en.wikipedia.org/wiki/Kalandula%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG"
+    },
+    {
+      "file": "assets/media/place-ao-lua.jpg",
+      "kind": "place",
+      "id": "ao-lua",
+      "source": "https://pt.wikipedia.org/wiki/Miradouro%20da%20Lua",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Miradouro_da_Lua.jpg"
+    },
+    {
+      "file": "assets/media/place-mz-ilha.jpg",
+      "kind": "place",
+      "id": "mz-ilha",
+      "source": "https://en.wikipedia.org/wiki/Island%20of%20Mozambique",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ilha_de_Mocambique.jpg"
+    },
+    {
+      "file": "assets/media/place-mz-bazaruto.jpg",
+      "kind": "place",
+      "id": "mz-bazaruto",
+      "source": "https://en.wikipedia.org/wiki/Bazaruto%20Archipelago",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ISS059-E-92404_-_View_of_Mozambique.jpg"
+    },
+    {
+      "file": "assets/media/place-mz-gorongosa.jpg",
+      "kind": "place",
+      "id": "mz-gorongosa",
+      "source": "https://en.wikipedia.org/wiki/Gorongosa%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Gorongosa_Park_Gate.JPG"
+    },
+    {
+      "file": "assets/media/place-cv-fogo.jpg",
+      "kind": "place",
+      "id": "cv-fogo",
+      "source": "https://en.wikipedia.org/wiki/Pico%20do%20Fogo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Cape_Verde_Pico_do_Fogo_b.jpg"
+    },
+    {
+      "file": "assets/media/place-cv-cidadevelha.jpg",
+      "kind": "place",
+      "id": "cv-cidadevelha",
+      "source": "https://en.wikipedia.org/wiki/Cidade%20Velha",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Cidade_Velha_Pelourinho_square_b_2011.jpg"
+    },
+    {
+      "file": "assets/media/place-cv-sal.jpg",
+      "kind": "place",
+      "id": "cv-sal",
+      "source": "https://en.wikipedia.org/wiki/Sal%2C%20Cape%20Verde",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Bela-vista-net-Sal-map.jpg"
+    },
+    {
+      "file": "assets/media/place-gw-bijagos.jpg",
+      "kind": "place",
+      "id": "gw-bijagos",
+      "source": "https://en.wikipedia.org/wiki/Bijag%C3%B3s%20Islands",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "L'Archipel_des_Bijagos_vu_par_Sentinel_2.jpg"
+    },
+    {
+      "file": "assets/media/place-gw-orango.jpg",
+      "kind": "place",
+      "id": "gw-orango",
+      "source": "https://en.wikipedia.org/wiki/Orango%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lagoa_com_hipopótamos_02.jpg"
+    },
+    {
+      "file": "assets/media/place-gw-cacheu.jpg",
+      "kind": "place",
+      "id": "gw-cacheu",
+      "source": "https://en.wikipedia.org/wiki/Cacheu",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Forte_de_Cacheu_4.jpg"
+    },
+    {
+      "file": "assets/media/place-st-caogrande.jpg",
+      "kind": "place",
+      "id": "st-caogrande",
+      "source": "https://en.wikipedia.org/wiki/Pico%20C%C3%A3o%20Grande",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Pico_Cão_Grande.jpg"
+    },
+    {
+      "file": "assets/media/place-st-principe.png",
+      "kind": "place",
+      "id": "st-principe",
+      "source": "https://en.wikipedia.org/wiki/Pr%C3%ADncipe",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tp-map.png"
+    },
+    {
+      "file": "assets/media/place-st-obo.jpg",
+      "kind": "place",
+      "id": "st-obo",
+      "source": "https://en.wikipedia.org/wiki/Parque%20Natural%20Ob%C3%B4%20de%20S%C3%A3o%20Tom%C3%A9",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Typical_landscape_of_the_park_in_Caué_district.jpg"
+    },
+    {
+      "file": "assets/media/place-gq-montealen.jpg",
+      "kind": "place",
+      "id": "gq-montealen",
+      "source": "https://en.wikipedia.org/wiki/Monte%20Al%C3%A9n%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Nationalpark_Monte_Alén_(Tafel).jpg"
+    },
+    {
+      "file": "assets/media/place-gq-malabo.jpg",
+      "kind": "place",
+      "id": "gq-malabo",
+      "source": "https://es.wikipedia.org/wiki/Catedral%20de%20Santa%20Isabel%20(Malabo)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Santa_Isabel_Malabo_20131224_140204.jpg"
+    },
+    {
+      "file": "assets/media/place-gq-bioko.png",
+      "kind": "place",
+      "id": "gq-bioko",
+      "source": "https://en.wikipedia.org/wiki/Bioko",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Bioko.png"
+    },
+    {
+      "file": "assets/media/place-tl-cristorei.jpg",
+      "kind": "place",
+      "id": "tl-cristorei",
+      "source": "https://en.wikipedia.org/wiki/Cristo%20Rei%20of%20Dili",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Christ_Dili.jpg"
+    },
+    {
+      "file": "assets/media/place-tl-atauro.jpg",
+      "kind": "place",
+      "id": "tl-atauro",
+      "source": "https://en.wikipedia.org/wiki/Atauro",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Atauro_coast_2.jpg"
+    },
+    {
+      "file": "assets/media/place-tl-ramelau.jpg",
+      "kind": "place",
+      "id": "tl-ramelau",
+      "source": "https://en.wikipedia.org/wiki/Tatamailau",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "View_to_Mt_Tatamailau,_Ainaro_on_a_clear_day.jpg"
+    },
+    {
+      "file": "assets/media/place-gy-kaieteur.jpg",
+      "kind": "place",
+      "id": "gy-kaieteur",
+      "source": "https://en.wikipedia.org/wiki/Kaieteur%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "GuyanaKaieteurFalls2004.jpg"
+    },
+    {
+      "file": "assets/media/place-gy-stabroek.jpg",
+      "kind": "place",
+      "id": "gy-stabroek",
+      "source": "https://en.wikipedia.org/wiki/Stabroek%20Market",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Stabroek.JPG"
+    },
+    {
+      "file": "assets/media/place-sr-paramaribo.png",
+      "kind": "place",
+      "id": "sr-paramaribo",
+      "source": "https://en.wikipedia.org/wiki/Paramaribo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Paramaribo_city_collage.png"
+    },
+    {
+      "file": "assets/media/place-sr-central.jpg",
+      "kind": "place",
+      "id": "sr-central",
+      "source": "https://en.wikipedia.org/wiki/Central%20Suriname%20Nature%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Amazon_jungle_from_above.jpg"
+    },
+    {
+      "file": "assets/media/place-mx-chichen.jpg",
+      "kind": "place",
+      "id": "mx-chichen",
+      "source": "https://en.wikipedia.org/wiki/Chichen%20Itza",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Chichen_Itza_3.jpg"
+    },
+    {
+      "file": "assets/media/place-mx-teotihuacan.jpg",
+      "kind": "place",
+      "id": "mx-teotihuacan",
+      "source": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ZA77_Teotihuacán_edo_de_mex_Herberto_de_la_rosa.jpg"
+    },
+    {
+      "file": "assets/media/place-bz-bluehole.jpg",
+      "kind": "place",
+      "id": "bz-bluehole",
+      "source": "https://en.wikipedia.org/wiki/Great%20Blue%20Hole",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Great_Blue_Hole.jpg"
+    },
+    {
+      "file": "assets/media/place-gt-tikal.jpg",
+      "kind": "place",
+      "id": "gt-tikal",
+      "source": "https://en.wikipedia.org/wiki/Tikal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tikal_3.jpg"
+    },
+    {
+      "file": "assets/media/place-gt-atitlan.jpg",
+      "kind": "place",
+      "id": "gt-atitlan",
+      "source": "https://en.wikipedia.org/wiki/Lake%20Atitl%C3%A1n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lago_de_Atitlan_seen_from_orbit.jpg"
+    },
+    {
+      "file": "assets/media/place-hn-copan.jpg",
+      "kind": "place",
+      "id": "hn-copan",
+      "source": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Copan_sculpture.jpg"
+    },
+    {
+      "file": "assets/media/place-hn-roatan.jpg",
+      "kind": "place",
+      "id": "hn-roatan",
+      "source": "https://en.wikipedia.org/wiki/Roat%C3%A1n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Westbay2106.jpg"
+    },
+    {
+      "file": "assets/media/place-sv-joya.jpg",
+      "kind": "place",
+      "id": "sv-joya",
+      "source": "https://en.wikipedia.org/wiki/Joya%20de%20Cer%C3%A9n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG"
+    },
+    {
+      "file": "assets/media/place-sv-santaana.jpg",
+      "kind": "place",
+      "id": "sv-santaana",
+      "source": "https://en.wikipedia.org/wiki/Santa%20Ana%20Volcano",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Santa_Ana_Volcano.USAF.C-130.1.jpg"
+    },
+    {
+      "file": "assets/media/place-ni-ometepe.png",
+      "kind": "place",
+      "id": "ni-ometepe",
+      "source": "https://en.wikipedia.org/wiki/Ometepe",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ometepemap.png"
+    },
+    {
+      "file": "assets/media/place-ni-leonviejo.jpg",
+      "kind": "place",
+      "id": "ni-leonviejo",
+      "source": "https://en.wikipedia.org/wiki/Le%C3%B3n%20Viejo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ruinas_leon_viejo36.jpg"
+    },
+    {
+      "file": "assets/media/place-cr-monteverde.jpg",
+      "kind": "place",
+      "id": "cr-monteverde",
+      "source": "https://en.wikipedia.org/wiki/Monteverde%20Cloud%20Forest%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Monteverde_bosque.jpg"
+    },
+    {
+      "file": "assets/media/place-cr-arenal.jpg",
+      "kind": "place",
+      "id": "cr-arenal",
+      "source": "https://en.wikipedia.org/wiki/Arenal%20Volcano",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Arenal_volcano_(70785p)_(cropped).jpg"
+    },
+    {
+      "file": "assets/media/place-pa-canal.png",
+      "kind": "place",
+      "id": "pa-canal",
+      "source": "https://en.wikipedia.org/wiki/Panama%20Canal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Panama_Canal_Map_EN.svg"
+    },
+    {
+      "file": "assets/media/place-pa-casco.jpg",
+      "kind": "place",
+      "id": "pa-casco",
+      "source": "https://en.wikipedia.org/wiki/Casco%20Viejo%2C%20Panama",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Casco_Antiguo_(San_Felipe)_-_Pamama.jpg"
+    },
+    {
+      "file": "assets/media/place-cu-habana.png",
+      "kind": "place",
+      "id": "cu-habana",
+      "source": "https://en.wikipedia.org/wiki/Old%20Havana",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Havana_Map_-_Habana_Vieja.png"
+    },
+    {
+      "file": "assets/media/place-cu-vinales.jpg",
+      "kind": "place",
+      "id": "cu-vinales",
+      "source": "https://en.wikipedia.org/wiki/Vi%C3%B1ales%20Valley",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Viñales_Valley.jpg"
+    },
+    {
+      "file": "assets/media/place-ht-citadelle.jpg",
+      "kind": "place",
+      "id": "ht-citadelle",
+      "source": "https://en.wikipedia.org/wiki/Citadelle%20Laferri%C3%A8re",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Citadelle_Laferrière.jpg"
+    },
+    {
+      "file": "assets/media/place-ht-sanssouci.jpg",
+      "kind": "place",
+      "id": "ht-sanssouci",
+      "source": "https://en.wikipedia.org/wiki/Sans-Souci%20Palace",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Palais_du_sans-soucis.JPG"
+    },
+    {
+      "file": "assets/media/place-do-duarte.jpg",
+      "kind": "place",
+      "id": "do-duarte",
+      "source": "https://en.wikipedia.org/wiki/Pico%20Duarte",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Hispaniolanpineforest.jpg"
+    },
+    {
+      "file": "assets/media/place-do-colonial.jpg",
+      "kind": "place",
+      "id": "do-colonial",
+      "source": "https://en.wikipedia.org/wiki/Ciudad%20Colonial%20(Santo%20Domingo)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg"
+    },
+    {
+      "file": "assets/media/place-jm-dunns.jpg",
+      "kind": "place",
+      "id": "jm-dunns",
+      "source": "https://en.wikipedia.org/wiki/Dunn's%20River%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dunns_River_Falls_climb.JPG"
+    },
+    {
+      "file": "assets/media/place-tt-maracas.png",
+      "kind": "place",
+      "id": "tt-maracas",
+      "source": "https://en.wikipedia.org/wiki/Trinidad",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Td-map.png"
+    },
+    {
+      "file": "assets/media/place-bs-deans.jpg",
+      "kind": "place",
+      "id": "bs-deans",
+      "source": "https://en.wikipedia.org/wiki/Dean's%20Blue%20Hole",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dean’s_Blue_Hole.jpg"
+    },
+    {
+      "file": "assets/media/place-bs-exuma.png",
+      "kind": "place",
+      "id": "bs-exuma",
+      "source": "https://en.wikipedia.org/wiki/Exuma",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Exuma_and_Cays_in_Bahamas_(zoom).svg"
+    },
+    {
+      "file": "assets/media/place-bb-harrisons.jpg",
+      "kind": "place",
+      "id": "bb-harrisons",
+      "source": "https://en.wikipedia.org/wiki/Harrison's%20Cave",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Harrisoncave1.JPG"
+    },
+    {
+      "file": "assets/media/place-bb-bathsheba.jpg",
+      "kind": "place",
+      "id": "bb-bathsheba",
+      "source": "https://en.wikipedia.org/wiki/Bathsheba%2C%20Barbados",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Bathsheba,_Barbados_08.jpg"
+    },
+    {
+      "file": "assets/media/place-ag-dockyard.jpg",
+      "kind": "place",
+      "id": "ag-dockyard",
+      "source": "https://en.wikipedia.org/wiki/Nelson's%20Dockyard",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Nelson's_Dockyard.jpg"
+    },
+    {
+      "file": "assets/media/place-dm-boiling.jpg",
+      "kind": "place",
+      "id": "dm-boiling",
+      "source": "https://en.wikipedia.org/wiki/Boiling%20Lake",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dominica_Boiling_Lake.jpg"
+    },
+    {
+      "file": "assets/media/place-dm-troispitons.jpg",
+      "kind": "place",
+      "id": "dm-troispitons",
+      "source": "https://en.wikipedia.org/wiki/Morne%20Trois%20Pitons%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dominica_Hiking_Path.JPG"
+    },
+    {
+      "file": "assets/media/place-kn-brimstone.jpg",
+      "kind": "place",
+      "id": "kn-brimstone",
+      "source": "https://en.wikipedia.org/wiki/Brimstone%20Hill%20Fortress%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "BrimstoneHill01.jpg"
+    },
+    {
+      "file": "assets/media/place-kn-liamuiga.jpg",
+      "kind": "place",
+      "id": "kn-liamuiga",
+      "source": "https://en.wikipedia.org/wiki/Mount%20Liamuiga",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Mt_Liamuiga_St_Kitts.jpg"
+    },
+    {
+      "file": "assets/media/place-vc-soufriere.jpg",
+      "kind": "place",
+      "id": "vc-soufriere",
+      "source": "https://en.wikipedia.org/wiki/La%20Soufri%C3%A8re%20(Saint%20Vincent)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Soufriere.jpg"
+    },
+    {
+      "file": "assets/media/place-vc-tobagocays.jpg",
+      "kind": "place",
+      "id": "vc-tobagocays",
+      "source": "https://en.wikipedia.org/wiki/Tobago%20Cays",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tobagocays2018.jpg"
+    },
+    {
+      "file": "assets/media/place-pr-oldsanjuan.jpg",
+      "kind": "place",
+      "id": "pr-oldsanjuan",
+      "source": "https://en.wikipedia.org/wiki/Old%20San%20Juan",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Castillo_San_Felipe_del_Morro_aerial,_May_2024_-_01_(cropped).jpg"
+    },
+    {
+      "file": "assets/media/place-pr-yunque.jpg",
+      "kind": "place",
+      "id": "pr-yunque",
+      "source": "https://en.wikipedia.org/wiki/El%20Yunque%20National%20Forest",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Top_of_El_Yunque,_from_the_Yokahú_Tower,_an_observation_tower_built_in_1963_(cropped).jpg"
+    },
+    {
+      "file": "assets/media/place-vi-trunk.jpg",
+      "kind": "place",
+      "id": "vi-trunk",
+      "source": "https://en.wikipedia.org/wiki/Trunk%20Bay",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "StJohnTrunkBay.jpg"
+    },
+    {
+      "file": "assets/media/place-mq-pelee.jpg",
+      "kind": "place",
+      "id": "mq-pelee",
+      "source": "https://en.wikipedia.org/wiki/Mount%20Pel%C3%A9e",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ville_de_Saint-Pierre.jpg"
+    },
+    {
+      "file": "assets/media/place-gp-soufriere.jpg",
+      "kind": "place",
+      "id": "gp-soufriere",
+      "source": "https://en.wikipedia.org/wiki/La%20Soufri%C3%A8re%20(Saint%20Vincent)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Soufriere.jpg"
+    },
+    {
+      "file": "assets/media/place-ms-volcano.jpg",
+      "kind": "place",
+      "id": "ms-volcano",
+      "source": "https://en.wikipedia.org/wiki/Soufri%C3%A8re%20Hills",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Soufriere_Hills.jpg"
+    },
+    {
+      "file": "assets/media/place-dz-tassili.jpg",
+      "kind": "place",
+      "id": "dz-tassili",
+      "source": "https://en.wikipedia.org/wiki/Tassili%20n'Ajjer",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Map_of_Tassili_n'Ajjer_and_surroundings-en.jpg"
+    },
+    {
+      "file": "assets/media/place-dz-timgad.jpg",
+      "kind": "place",
+      "id": "dz-timgad",
+      "source": "https://en.wikipedia.org/wiki/Timgad",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Timgad_(15685889550).jpg"
+    },
+    {
+      "file": "assets/media/place-eg-giza.jpg",
+      "kind": "place",
+      "id": "eg-giza",
+      "source": "https://en.wikipedia.org/wiki/Giza%20pyramid%20complex",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Pyramids_of_the_Giza_Necropolis.jpg"
+    },
+    {
+      "file": "assets/media/place-eg-kings.jpg",
+      "kind": "place",
+      "id": "eg-kings",
+      "source": "https://en.wikipedia.org/wiki/Valley%20of%20the%20Kings",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Luxor,_Tal_der_Könige_(1995,_860x605).jpg"
+    },
+    {
+      "file": "assets/media/place-eg-abusimbel.jpg",
+      "kind": "place",
+      "id": "eg-abusimbel",
+      "source": "https://en.wikipedia.org/wiki/Abu%20Simbel",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg"
+    },
+    {
+      "file": "assets/media/place-ly-leptis.jpg",
+      "kind": "place",
+      "id": "ly-leptis",
+      "source": "https://en.wikipedia.org/wiki/Leptis%20Magna",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Leptis_Magna_(29)_(8288918733).jpg"
+    },
+    {
+      "file": "assets/media/place-ly-acacus.jpg",
+      "kind": "place",
+      "id": "ly-acacus",
+      "source": "https://en.wikipedia.org/wiki/Acacus%20Mountains",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tadrart_Acacus_1.jpg"
+    },
+    {
+      "file": "assets/media/place-ma-aitben.jpg",
+      "kind": "place",
+      "id": "ma-aitben",
+      "source": "https://en.wikipedia.org/wiki/A%C3%AFt%20Benhaddou",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ksar_Aït_Benhaddou,_Marocco_(أيت_بن_حدو،_المغرب,_ⴰⵢⵜ_ⵃⴰⴷⴷⵓ).jpg"
+    },
+    {
+      "file": "assets/media/place-ma-volubilis.jpg",
+      "kind": "place",
+      "id": "ma-volubilis",
+      "source": "https://en.wikipedia.org/wiki/Volubilis",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Volubilis_Longshot_II.jpg"
+    },
+    {
+      "file": "assets/media/place-ma-fez.jpg",
+      "kind": "place",
+      "id": "ma-fez",
+      "source": "https://en.wikipedia.org/wiki/Fes%20el%20Bali",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Fes_Bab_Bou_Jeloud_2011.jpg"
+    },
+    {
+      "file": "assets/media/place-sd-meroe.jpg",
+      "kind": "place",
+      "id": "sd-meroe",
+      "source": "https://en.wikipedia.org/wiki/Mero%C3%AB",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "NubianMeroePyramids30sep2005(2).jpg"
+    },
+    {
+      "file": "assets/media/place-sd-barkal.jpg",
+      "kind": "place",
+      "id": "sd-barkal",
+      "source": "https://en.wikipedia.org/wiki/Jebel%20Barkal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Gebel_Barkal.jpg"
+    },
+    {
+      "file": "assets/media/place-tn-carthage.png",
+      "kind": "place",
+      "id": "tn-carthage",
+      "source": "https://en.wikipedia.org/wiki/Carthage",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Montage_ville_de_Carthage.png"
+    },
+    {
+      "file": "assets/media/place-tn-eljem.jpg",
+      "kind": "place",
+      "id": "tn-eljem",
+      "source": "https://en.wikipedia.org/wiki/Amphitheatre%20of%20El%20Jem",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "The_Amphitheatre_of_El_Jem,_built_around_AD_238_in_Thysdrus_in_Africa_Proconsularis,_the_estimated_capacity_is_35,000,_Tunisia_-_52717762494.jpg"
+    },
+    {
+      "file": "assets/media/place-bw-okavango.jpg",
+      "kind": "place",
+      "id": "bw-okavango",
+      "source": "https://en.wikipedia.org/wiki/Okavango%20Delta",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Okavango_Delta,_Botswana1.jpg"
+    },
+    {
+      "file": "assets/media/place-bw-tsodilo.jpg",
+      "kind": "place",
+      "id": "bw-tsodilo",
+      "source": "https://en.wikipedia.org/wiki/Tsodilo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tsodilo_rock_paintings_1.jpg"
+    },
+    {
+      "file": "assets/media/place-ls-sehlabathebe.jpg",
+      "kind": "place",
+      "id": "ls-sehlabathebe",
+      "source": "https://en.wikipedia.org/wiki/Sehlabathebe%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg"
+    },
+    {
+      "file": "assets/media/place-ls-maletsunyane.jpg",
+      "kind": "place",
+      "id": "ls-maletsunyane",
+      "source": "https://en.wikipedia.org/wiki/Maletsunyane%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Maletsunyanefalls.JPG"
+    },
+    {
+      "file": "assets/media/place-na-sossusvlei.jpg",
+      "kind": "place",
+      "id": "na-sossusvlei",
+      "source": "https://en.wikipedia.org/wiki/Sossusvlei",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Sossusvlei.jpg"
+    },
+    {
+      "file": "assets/media/place-na-twyfelfontein.jpg",
+      "kind": "place",
+      "id": "na-twyfelfontein",
+      "source": "https://en.wikipedia.org/wiki/Twyfelfontein",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Twyfelfontein_16.jpg"
+    },
+    {
+      "file": "assets/media/place-na-etosha.jpg",
+      "kind": "place",
+      "id": "na-etosha",
+      "source": "https://en.wikipedia.org/wiki/Etosha%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dust_Cloud_in_Etosha_National_Park.jpg"
+    },
+    {
+      "file": "assets/media/place-sz-mlilwane.jpg",
+      "kind": "place",
+      "id": "sz-mlilwane",
+      "source": "https://en.wikipedia.org/wiki/Mlilwane%20Wildlife%20Sanctuary",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Zabras_in_Mlilwane_Wildlife_Sanctuary.jpg"
+    },
+    {
+      "file": "assets/media/place-sz-hlane.jpg",
+      "kind": "place",
+      "id": "sz-hlane",
+      "source": "https://en.wikipedia.org/wiki/Hlane%20Royal%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Hlane-Basic-Hide-At-Hippo-Pool.JPG"
+    },
+    {
+      "file": "assets/media/place-za-table.jpg",
+      "kind": "place",
+      "id": "za-table",
+      "source": "https://en.wikipedia.org/wiki/Table%20Mountain",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Table_Mountain_DanieVDM.jpg"
+    },
+    {
+      "file": "assets/media/place-za-robben.jpg",
+      "kind": "place",
+      "id": "za-robben",
+      "source": "https://en.wikipedia.org/wiki/Robben%20Island",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Robben_Island_-_Cape_Town,_South_Africa_(3883849594).jpg"
+    },
+    {
+      "file": "assets/media/place-za-kruger.jpg",
+      "kind": "place",
+      "id": "za-kruger",
+      "source": "https://en.wikipedia.org/wiki/Kruger%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Kruger_Zebra.JPG"
+    },
+    {
+      "file": "assets/media/place-bj-abomey.jpg",
+      "kind": "place",
+      "id": "bj-abomey",
+      "source": "https://en.wikipedia.org/wiki/Royal%20Palaces%20of%20Abomey",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Abomey_2006_1.jpg"
+    },
+    {
+      "file": "assets/media/place-bj-ouidah.jpg",
+      "kind": "place",
+      "id": "bj-ouidah",
+      "source": "https://en.wikipedia.org/wiki/Ouidah",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Door_of_no_return.jpg"
+    },
+    {
+      "file": "assets/media/place-bf-loropeni.jpg",
+      "kind": "place",
+      "id": "bf-loropeni",
+      "source": "https://en.wikipedia.org/wiki/Ruins%20of%20Lorop%C3%A9ni",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "2016.05-441-131ap_wall_Loropéni_Ruins_nr.Loropéni(Poni_Prv.),BF_sun15may2016-1106h.jpg"
+    },
+    {
+      "file": "assets/media/place-bf-w.jpg",
+      "kind": "place",
+      "id": "bf-w",
+      "source": "https://en.wikipedia.org/wiki/W%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Mekrou_river_in_W-National_Park_MS_6380.JPG"
+    },
+    {
+      "file": "assets/media/place-ci-tai.jpg",
+      "kind": "place",
+      "id": "ci-tai",
+      "source": "https://en.wikipedia.org/wiki/Ta%C3%AF%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Taï_National_Park_(24148248710).jpg"
+    },
+    {
+      "file": "assets/media/place-gm-kunta.jpg",
+      "kind": "place",
+      "id": "gm-kunta",
+      "source": "https://en.wikipedia.org/wiki/Kunta%20Kinteh%20Island",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "River_gambia_galleryfull.jpg"
+    },
+    {
+      "file": "assets/media/place-gm-circles.jpg",
+      "kind": "place",
+      "id": "gm-circles",
+      "source": "https://en.wikipedia.org/wiki/Senegambian%20stone%20circles",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Wassu_Stone_Circle.jpg"
+    },
+    {
+      "file": "assets/media/place-gh-capecoast.jpg",
+      "kind": "place",
+      "id": "gh-capecoast",
+      "source": "https://en.wikipedia.org/wiki/Cape%20Coast%20Castle",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Cape_Coast_Castle,_Cape_Coast,_Ghana.JPG"
+    },
+    {
+      "file": "assets/media/place-gh-kakum.jpg",
+      "kind": "place",
+      "id": "gh-kakum",
+      "source": "https://en.wikipedia.org/wiki/Kakum%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Kakum.jpg"
+    },
+    {
+      "file": "assets/media/place-gn-nimba.jpg",
+      "kind": "place",
+      "id": "gn-nimba",
+      "source": "https://en.wikipedia.org/wiki/Mount%20Nimba%20Strict%20Nature%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Nimba_Range.jpg"
+    },
+    {
+      "file": "assets/media/place-gn-fouta.png",
+      "kind": "place",
+      "id": "gn-fouta",
+      "source": "https://en.wikipedia.org/wiki/Fouta%20Djallon",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Guinea_Highlands_map.png"
+    },
+    {
+      "file": "assets/media/place-ml-timbuktu.jpg",
+      "kind": "place",
+      "id": "ml-timbuktu",
+      "source": "https://en.wikipedia.org/wiki/Timbuktu",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Donkeys,_Timbuktu.jpg"
+    },
+    {
+      "file": "assets/media/place-ml-bandia.jpg",
+      "kind": "place",
+      "id": "ml-bandia",
+      "source": "https://en.wikipedia.org/wiki/Bandiagara%20Escarpment",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Les_Falaises_de_Bandiagara.jpg"
+    },
+    {
+      "file": "assets/media/place-mr-arguin.jpg",
+      "kind": "place",
+      "id": "mr-arguin",
+      "source": "https://en.wikipedia.org/wiki/Banc%20d'Arguin%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Bancdarguin_map_lg.jpg"
+    },
+    {
+      "file": "assets/media/place-mr-chinguetti.jpg",
+      "kind": "place",
+      "id": "mr-chinguetti",
+      "source": "https://en.wikipedia.org/wiki/Chinguetti",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Chinguetti-Vue_Goblale_Vieille_ville.jpg"
+    },
+    {
+      "file": "assets/media/place-ne-agadez.jpg",
+      "kind": "place",
+      "id": "ne-agadez",
+      "source": "https://en.wikipedia.org/wiki/Agadez",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "1997_277-16A_Agadez_hotel.jpg"
+    },
+    {
+      "file": "assets/media/place-ng-osun.jpg",
+      "kind": "place",
+      "id": "ng-osun",
+      "source": "https://en.wikipedia.org/wiki/Osun-Osogbo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Osun_groove_Osogbo.jpg"
+    },
+    {
+      "file": "assets/media/place-sn-goree.jpg",
+      "kind": "place",
+      "id": "sn-goree",
+      "source": "https://en.wikipedia.org/wiki/Gor%C3%A9e",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ile-de-goree.jpg"
+    },
+    {
+      "file": "assets/media/place-sn-saintlouis.jpg",
+      "kind": "place",
+      "id": "sn-saintlouis",
+      "source": "https://en.wikipedia.org/wiki/Saint-Louis%2C%20Senegal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Island_of_Saint-Louis-113799.jpg"
+    },
+    {
+      "file": "assets/media/place-tg-koutammakou.jpg",
+      "kind": "place",
+      "id": "tg-koutammakou",
+      "source": "https://en.wikipedia.org/wiki/Koutammakou",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Togo_Taberma_house_02.jpg"
+    },
+    {
+      "file": "assets/media/place-tg-togo.jpg",
+      "kind": "place",
+      "id": "tg-togo",
+      "source": "https://en.wikipedia.org/wiki/Lake%20Togo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lagune_in_Aného.jpg"
+    },
+    {
+      "file": "assets/media/place-cm-dja.jpg",
+      "kind": "place",
+      "id": "cm-dja",
+      "source": "https://en.wikipedia.org/wiki/Dja%20Faunal%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dja_River_and_pirogue.JPG"
+    },
+    {
+      "file": "assets/media/place-cm-cameroon.jpg",
+      "kind": "place",
+      "id": "cm-cameroon",
+      "source": "https://en.wikipedia.org/wiki/Mount%20Cameroon",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Mount_Cameroon_view_from_Buea_(Soppo).jpg"
+    },
+    {
+      "file": "assets/media/place-cf-dzanga.jpg",
+      "kind": "place",
+      "id": "cf-dzanga",
+      "source": "https://en.wikipedia.org/wiki/Dzanga-Sangha%20Special%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Dzanga_Sangha_Entry_Point,_Central_African_Republic.jpg"
+    },
+    {
+      "file": "assets/media/place-cf-manovo.jpg",
+      "kind": "place",
+      "id": "cf-manovo",
+      "source": "https://en.wikipedia.org/wiki/Manovo-Gounda%20St.%20Floris%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Manovo.jpg"
+    },
+    {
+      "file": "assets/media/place-td-ounianga.jpg",
+      "kind": "place",
+      "id": "td-ounianga",
+      "source": "https://en.wikipedia.org/wiki/Lakes%20of%20Ounianga",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ounianga_Serir.jpg"
+    },
+    {
+      "file": "assets/media/place-td-ennedi.jpg",
+      "kind": "place",
+      "id": "td-ennedi",
+      "source": "https://en.wikipedia.org/wiki/Ennedi%20Plateau",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "24_Kamele_ziehen_zur_Wasserstelle_im_Ennedi-Gebirge_im_Tschad.jpg"
+    },
+    {
+      "file": "assets/media/place-cg-nouabale.jpg",
+      "kind": "place",
+      "id": "cg-nouabale",
+      "source": "https://en.wikipedia.org/wiki/Nouabal%C3%A9-Ndoki%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Loxodonta_cyclotis_29048923.jpg"
+    },
+    {
+      "file": "assets/media/place-cd-virunga.jpg",
+      "kind": "place",
+      "id": "cd-virunga",
+      "source": "https://en.wikipedia.org/wiki/Virunga%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Virunga_National_Park-107997.jpg"
+    },
+    {
+      "file": "assets/media/place-cd-okapi.jpg",
+      "kind": "place",
+      "id": "cd-okapi",
+      "source": "https://en.wikipedia.org/wiki/Okapi%20Wildlife%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Epulu_Okapi_Reserve.jpg"
+    },
+    {
+      "file": "assets/media/place-ga-lope.jpg",
+      "kind": "place",
+      "id": "ga-lope",
+      "source": "https://en.wikipedia.org/wiki/Lop%C3%A9%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lopé_National_Park_river_crop.jpg"
+    },
+    {
+      "file": "assets/media/place-ga-ivindo.jpg",
+      "kind": "place",
+      "id": "ga-ivindo",
+      "source": "https://en.wikipedia.org/wiki/Ivindo%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Waterfall_ivindo_gabon.jpg"
+    },
+    {
+      "file": "assets/media/place-km-karthala.jpg",
+      "kind": "place",
+      "id": "km-karthala",
+      "source": "https://en.wikipedia.org/wiki/Mount%20Karthala",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Mount_Karthala_(11000398163).jpg"
+    },
+    {
+      "file": "assets/media/place-dj-assal.jpg",
+      "kind": "place",
+      "id": "dj-assal",
+      "source": "https://en.wikipedia.org/wiki/Lake%20Assal%20(Djibouti)",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lake_Assal_NASA.jpg"
+    },
+    {
+      "file": "assets/media/place-dj-day.jpg",
+      "kind": "place",
+      "id": "dj-day",
+      "source": "https://en.wikipedia.org/wiki/Day%20Forest%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Goda_Mountains_-_National_Park_of_Forêt_du_Day.jpg"
+    },
+    {
+      "file": "assets/media/place-mg-tsingy.jpg",
+      "kind": "place",
+      "id": "mg-tsingy",
+      "source": "https://en.wikipedia.org/wiki/Tsingy%20de%20Bemaraha%20Strict%20Nature%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg"
+    },
+    {
+      "file": "assets/media/place-mg-baobabs.jpg",
+      "kind": "place",
+      "id": "mg-baobabs",
+      "source": "https://en.wikipedia.org/wiki/Avenue%20of%20the%20Baobabs",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Adansonia_grandidieri_Pat_Hooper.jpg"
+    },
+    {
+      "file": "assets/media/place-mu-lemorne.jpg",
+      "kind": "place",
+      "id": "mu-lemorne",
+      "source": "https://en.wikipedia.org/wiki/Le%20Morne%20Brabant",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg"
+    },
+    {
+      "file": "assets/media/place-mu-aapravasi.jpg",
+      "kind": "place",
+      "id": "mu-aapravasi",
+      "source": "https://en.wikipedia.org/wiki/Aapravasi%20Ghat",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Aapravasi_Ghat_Museum,_Mauritius_(41).jpg"
+    },
+    {
+      "file": "assets/media/place-sc-vallee.jpg",
+      "kind": "place",
+      "id": "sc-vallee",
+      "source": "https://en.wikipedia.org/wiki/Vall%C3%A9e%20de%20Mai",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Valleé_de_mai2.jpg"
+    },
+    {
+      "file": "assets/media/place-sc-aldabra.jpg",
+      "kind": "place",
+      "id": "sc-aldabra",
+      "source": "https://en.wikipedia.org/wiki/Aldabra",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "An_Outpost_for_Evolution_at_Aldabra_Atoll.jpg"
+    },
+    {
+      "file": "assets/media/place-so-laasgeel.jpg",
+      "kind": "place",
+      "id": "so-laasgeel",
+      "source": "https://en.wikipedia.org/wiki/Laas%20Geel",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Laas_Geel.jpg"
+    },
+    {
+      "file": "assets/media/place-so-shebelle.jpg",
+      "kind": "place",
+      "id": "so-shebelle",
+      "source": "https://en.wikipedia.org/wiki/Shebelle%20River",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ATMIS_Support_in_Beletweyne.jpg"
+    },
+    {
+      "file": "assets/media/place-er-asmara.png",
+      "kind": "place",
+      "id": "er-asmara",
+      "source": "https://en.wikipedia.org/wiki/Asmara",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Asmara_Montage.png"
+    },
+    {
+      "file": "assets/media/place-er-dahlak.jpg",
+      "kind": "place",
+      "id": "er-dahlak",
+      "source": "https://en.wikipedia.org/wiki/Dahlak%20Kebir",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Wrecks_on_Dahlak_Island.jpg"
+    },
+    {
+      "file": "assets/media/place-et-lalibela.jpg",
+      "kind": "place",
+      "id": "et-lalibela",
+      "source": "https://en.wikipedia.org/wiki/Lalibela",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lalibela,_san_giorgio,_esterno_24.jpg"
+    },
+    {
+      "file": "assets/media/place-et-simien.jpg",
+      "kind": "place",
+      "id": "et-simien",
+      "source": "https://en.wikipedia.org/wiki/Simien%20Mountains%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Semien_Mountains_9.jpg"
+    },
+    {
+      "file": "assets/media/place-bi-rusizi.jpg",
+      "kind": "place",
+      "id": "bi-rusizi",
+      "source": "https://en.wikipedia.org/wiki/Rusizi%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Rusizi_NP_hippopotamus.jpg"
+    },
+    {
+      "file": "assets/media/place-bi-gitega.jpg",
+      "kind": "place",
+      "id": "bi-gitega",
+      "source": "https://en.wikipedia.org/wiki/Gitega",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Diocèse_Gitega_y.jpg"
+    },
+    {
+      "file": "assets/media/place-ke-maasai.jpg",
+      "kind": "place",
+      "id": "ke-maasai",
+      "source": "https://en.wikipedia.org/wiki/Maasai%20Mara",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Sunset_and_clouds_over_Maasai_Mara_savanna_landscape,_Kenya.jpg"
+    },
+    {
+      "file": "assets/media/place-ke-turkana.jpg",
+      "kind": "place",
+      "id": "ke-turkana",
+      "source": "https://en.wikipedia.org/wiki/Lake%20Turkana%20National%20Parks",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "LakeTurkanaSouthIsland.jpg"
+    },
+    {
+      "file": "assets/media/place-mw-lake.jpg",
+      "kind": "place",
+      "id": "mw-lake",
+      "source": "https://en.wikipedia.org/wiki/Lake%20Malawi%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lake_malawi_national_park.jpg"
+    },
+    {
+      "file": "assets/media/place-mw-mulanje.jpg",
+      "kind": "place",
+      "id": "mw-mulanje",
+      "source": "https://en.wikipedia.org/wiki/Mulanje%20Massif",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Mulanje_ETM_26may02.jpg"
+    },
+    {
+      "file": "assets/media/place-rw-volcanoes.gif",
+      "kind": "place",
+      "id": "rw-volcanoes",
+      "source": "https://en.wikipedia.org/wiki/Volcanoes%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Volcanoes_National_Park_Banner_Image.gif"
+    },
+    {
+      "file": "assets/media/place-tz-serengeti.jpg",
+      "kind": "place",
+      "id": "tz-serengeti",
+      "source": "https://en.wikipedia.org/wiki/Serengeti%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Serengeti-Landscape-2012.JPG"
+    },
+    {
+      "file": "assets/media/place-tz-ngorongoro.jpg",
+      "kind": "place",
+      "id": "tz-ngorongoro",
+      "source": "https://en.wikipedia.org/wiki/Ngorongoro%20Conservation%20Area",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ngorongoro-1001-2.jpg"
+    },
+    {
+      "file": "assets/media/place-tz-kilimanjaro.jpg",
+      "kind": "place",
+      "id": "tz-kilimanjaro",
+      "source": "https://en.wikipedia.org/wiki/Kilimanjaro%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Entrance_to_Kilimanjaro_National_Park.JPG"
+    },
+    {
+      "file": "assets/media/place-tz-zanzibar.jpg",
+      "kind": "place",
+      "id": "tz-zanzibar",
+      "source": "https://en.wikipedia.org/wiki/Stone%20Town",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Zanzibar_sultan_palace.jpg"
+    },
+    {
+      "file": "assets/media/place-ug-bwindi.jpg",
+      "kind": "place",
+      "id": "ug-bwindi",
+      "source": "https://en.wikipedia.org/wiki/Bwindi%20Impenetrable%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Bwindi.JPG"
+    },
+    {
+      "file": "assets/media/place-ug-rwenzori.jpg",
+      "kind": "place",
+      "id": "ug-rwenzori",
+      "source": "https://en.wikipedia.org/wiki/Rwenzori%20Mountains%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Rwenzori_mountains_FP.jpg"
+    },
+    {
+      "file": "assets/media/place-ss-sudd.jpg",
+      "kind": "place",
+      "id": "ss-sudd",
+      "source": "https://en.wikipedia.org/wiki/Sudd",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Sudd_swamp.jpg"
+    },
+    {
+      "file": "assets/media/place-zm-victoria.jpg",
+      "kind": "place",
+      "id": "zm-victoria",
+      "source": "https://en.wikipedia.org/wiki/Victoria%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
+    },
+    {
+      "file": "assets/media/place-zm-luangwa.jpg",
+      "kind": "place",
+      "id": "zm-luangwa",
+      "source": "https://en.wikipedia.org/wiki/South%20Luangwa%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Luangwa_River_crossing.jpg"
+    },
+    {
+      "file": "assets/media/place-zw-greatzimbabwe.jpg",
+      "kind": "place",
+      "id": "zw-greatzimbabwe",
+      "source": "https://en.wikipedia.org/wiki/Great%20Zimbabwe",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg"
+    },
+    {
+      "file": "assets/media/place-ar-iguazu.jpg",
+      "kind": "place",
+      "id": "ar-iguazu",
+      "source": "https://en.wikipedia.org/wiki/Iguazu%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg"
+    },
+    {
+      "file": "assets/media/place-ar-perito.jpg",
+      "kind": "place",
+      "id": "ar-perito",
+      "source": "https://en.wikipedia.org/wiki/Perito%20Moreno%20Glacier",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Perito_Moreno_Glacier_2023.jpg"
+    },
+    {
+      "file": "assets/media/place-ar-humahuaca.jpg",
+      "kind": "place",
+      "id": "ar-humahuaca",
+      "source": "https://en.wikipedia.org/wiki/Quebrada%20de%20Humahuaca",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "AR378-Quebrada_de_Humahuaca.jpg"
+    },
+    {
+      "file": "assets/media/place-cl-rapanui.jpg",
+      "kind": "place",
+      "id": "cl-rapanui",
+      "source": "https://en.wikipedia.org/wiki/Rapa%20Nui%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ahu-Akivi-1.JPG"
+    },
+    {
+      "file": "assets/media/place-cl-torres.jpg",
+      "kind": "place",
+      "id": "cl-torres",
+      "source": "https://en.wikipedia.org/wiki/Torres%20del%20Paine%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Torres_del_Paine_y_cuernos_del_Paine,_montaje.jpg"
+    },
+    {
+      "file": "assets/media/place-pe-machu.jpg",
+      "kind": "place",
+      "id": "pe-machu",
+      "source": "https://en.wikipedia.org/wiki/Machu%20Picchu",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Machu_Picchu,_2023_(012).jpg"
+    },
+    {
+      "file": "assets/media/place-pe-lima.jpg",
+      "kind": "place",
+      "id": "pe-lima",
+      "source": "https://en.wikipedia.org/wiki/Historic%20Centre%20of%20Lima",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Plaza_de_Armas,_Lima.jpg"
+    },
+    {
+      "file": "assets/media/place-pe-nazca.jpg",
+      "kind": "place",
+      "id": "pe-nazca",
+      "source": "https://en.wikipedia.org/wiki/Nazca%20lines",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Líneas_de_Nazca,_Nazca,_Perú,_2015-07-29,_DD_49.JPG"
+    },
+    {
+      "file": "assets/media/place-co-cartagena.jpg",
+      "kind": "place",
+      "id": "co-cartagena",
+      "source": "https://en.wikipedia.org/wiki/Cartagena%2C%20Colombia",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Museo_Naval_del_Caribe.JPG"
+    },
+    {
+      "file": "assets/media/place-co-sanagustin.jpg",
+      "kind": "place",
+      "id": "co-sanagustin",
+      "source": "https://en.wikipedia.org/wiki/San%20Agust%C3%ADn%20Archaeological%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Parque_Arqueológico_de_San_Agustín-Mesita_A_06.jpg"
+    },
+    {
+      "file": "assets/media/place-co-ciudadperdida.jpg",
+      "kind": "place",
+      "id": "co-ciudadperdida",
+      "source": "https://en.wikipedia.org/wiki/Ciudad%20Perdida",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "CIUDAD_PERDIDA_2.jpg"
+    },
+    {
+      "file": "assets/media/place-ec-quito.jpg",
+      "kind": "place",
+      "id": "ec-quito",
+      "source": "https://en.wikipedia.org/wiki/Quito",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "FACHADA_ASAMBLEA_NACIONAL._QUITO,_20_DE_FEBRERO_2020._01.jpg"
+    },
+    {
+      "file": "assets/media/place-ec-galapagos.jpg",
+      "kind": "place",
+      "id": "ec-galapagos",
+      "source": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos%20Islands",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Lobo_marino_(Zalophus_californianus_wollebaeki),_Punta_Pitt,_isla_de_San_Cristóbal,_islas_Galápagos,_Ecuador,_2015-07-24,_DD_11.JPG"
+    },
+    {
+      "file": "assets/media/place-ec-cuenca.png",
+      "kind": "place",
+      "id": "ec-cuenca",
+      "source": "https://en.wikipedia.org/wiki/Cuenca%2C%20Ecuador",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Collage_Cuenca.png"
+    },
+    {
+      "file": "assets/media/place-bo-uyuni.jpg",
+      "kind": "place",
+      "id": "bo-uyuni",
+      "source": "https://en.wikipedia.org/wiki/Salar%20de%20Uyuni",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Salar_Uyuni_au01.jpg"
+    },
+    {
+      "file": "assets/media/place-bo-potosi.jpg",
+      "kind": "place",
+      "id": "bo-potosi",
+      "source": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Vista_de_la_Villa_Imperial_de_Potosí.jpg"
+    },
+    {
+      "file": "assets/media/place-bo-tiwanaku.jpg",
+      "kind": "place",
+      "id": "bo-tiwanaku",
+      "source": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "PUERTA_DEL_SOL_TIWANAKU.jpg"
+    },
+    {
+      "file": "assets/media/place-py-jesuit.jpg",
+      "kind": "place",
+      "id": "py-jesuit",
+      "source": "https://en.wikipedia.org/wiki/Jesuit%20Missions%20of%20La%20Sant%C3%ADsima%20Trinidad%20de%20Paran%C3%A1%20and%20Jes%C3%BAs%20de%20Tavarangue",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Trinidad_(Paraguay).JPG"
+    },
+    {
+      "file": "assets/media/place-py-itaipu.jpg",
+      "kind": "place",
+      "id": "py-itaipu",
+      "source": "https://en.wikipedia.org/wiki/Itaipu%20Dam",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Itaipu_geral.jpg"
+    },
+    {
+      "file": "assets/media/place-uy-colonia.jpg",
+      "kind": "place",
+      "id": "uy-colonia",
+      "source": "https://en.wikipedia.org/wiki/Colonia%20del%20Sacramento",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Basilica_del_Sanctísimo_Sacramento.jpg"
+    },
+    {
+      "file": "assets/media/place-ve-canaima.jpg",
+      "kind": "place",
+      "id": "ve-canaima",
+      "source": "https://en.wikipedia.org/wiki/Canaima%20National%20Park",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Wadakapiapo_Yuruani_tepuy_2010.jpg"
+    },
+    {
+      "file": "assets/media/place-ve-coro.jpg",
+      "kind": "place",
+      "id": "ve-coro",
+      "source": "https://en.wikipedia.org/wiki/Coro%2C%20Venezuela",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Casco_central_Santa_Ana_de_Coro,_estado_Falcon,_Venezuela.jpg"
+    },
+    {
+      "file": "assets/media/place-mx-chichen.jpg",
+      "kind": "place",
+      "id": "mx-chichen",
+      "source": "https://en.wikipedia.org/wiki/Chichen%20Itza",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Chichen_Itza_3.jpg"
+    },
+    {
+      "file": "assets/media/place-mx-teotihuacan.jpg",
+      "kind": "place",
+      "id": "mx-teotihuacan",
+      "source": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ZA77_Teotihuacán_edo_de_mex_Herberto_de_la_rosa.jpg"
+    },
+    {
+      "file": "assets/media/place-mx-palenque.jpg",
+      "kind": "place",
+      "id": "mx-palenque",
+      "source": "https://en.wikipedia.org/wiki/Palenque",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Palenque_Collage.jpg"
+    },
+    {
+      "file": "assets/media/place-bz-bluehole.jpg",
+      "kind": "place",
+      "id": "bz-bluehole",
+      "source": "https://en.wikipedia.org/wiki/Great%20Blue%20Hole",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Great_Blue_Hole.jpg"
+    },
+    {
+      "file": "assets/media/place-gt-tikal.jpg",
+      "kind": "place",
+      "id": "gt-tikal",
+      "source": "https://en.wikipedia.org/wiki/Tikal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Tikal_3.jpg"
+    },
+    {
+      "file": "assets/media/place-gt-antigua.jpg",
+      "kind": "place",
+      "id": "gt-antigua",
+      "source": "https://en.wikipedia.org/wiki/Antigua%20Guatemala",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Antigua_-_Arco.jpg"
+    },
+    {
+      "file": "assets/media/place-hn-copan.jpg",
+      "kind": "place",
+      "id": "hn-copan",
+      "source": "https://en.wikipedia.org/wiki/Cop%C3%A1n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Copan_sculpture.jpg"
+    },
+    {
+      "file": "assets/media/place-hn-roatan.jpg",
+      "kind": "place",
+      "id": "hn-roatan",
+      "source": "https://en.wikipedia.org/wiki/Roat%C3%A1n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Westbay2106.jpg"
+    },
+    {
+      "file": "assets/media/place-sv-joya.jpg",
+      "kind": "place",
+      "id": "sv-joya",
+      "source": "https://en.wikipedia.org/wiki/Joya%20de%20Cer%C3%A9n",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG"
+    },
+    {
+      "file": "assets/media/place-sv-tazumal.jpg",
+      "kind": "place",
+      "id": "sv-tazumal",
+      "source": "https://en.wikipedia.org/wiki/Tazumal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "ES_Tazumal_06_2011_2236.jpg"
+    },
+    {
+      "file": "assets/media/place-ni-leonviejo.jpg",
+      "kind": "place",
+      "id": "ni-leonviejo",
+      "source": "https://en.wikipedia.org/wiki/Le%C3%B3n%20Viejo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ruinas_leon_viejo36.jpg"
+    },
+    {
+      "file": "assets/media/place-ni-ometepe.png",
+      "kind": "place",
+      "id": "ni-ometepe",
+      "source": "https://en.wikipedia.org/wiki/Ometepe",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Ometepemap.png"
+    },
+    {
+      "file": "assets/media/place-cr-cocos.jpg",
+      "kind": "place",
+      "id": "cr-cocos",
+      "source": "https://en.wikipedia.org/wiki/Cocos%20Island",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Isla_del_coco.jpg"
+    },
+    {
+      "file": "assets/media/place-cr-arenal.jpg",
+      "kind": "place",
+      "id": "cr-arenal",
+      "source": "https://en.wikipedia.org/wiki/Arenal%20Volcano",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Arenal_volcano_(70785p)_(cropped).jpg"
+    },
+    {
+      "file": "assets/media/place-pa-casco.jpg",
+      "kind": "place",
+      "id": "pa-casco",
+      "source": "https://en.wikipedia.org/wiki/Casco%20Viejo%2C%20Panama",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Casco_Antiguo_(San_Felipe)_-_Pamama.jpg"
+    },
+    {
+      "file": "assets/media/place-pa-canal.png",
+      "kind": "place",
+      "id": "pa-canal",
+      "source": "https://en.wikipedia.org/wiki/Panama%20Canal",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Panama_Canal_Map_EN.svg"
+    },
+    {
+      "file": "assets/media/place-gy-kaieteur.jpg",
+      "kind": "place",
+      "id": "gy-kaieteur",
+      "source": "https://en.wikipedia.org/wiki/Kaieteur%20Falls",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "GuyanaKaieteurFalls2004.jpg"
+    },
+    {
+      "file": "assets/media/place-gy-iwokrama.jpg",
+      "kind": "place",
+      "id": "gy-iwokrama",
+      "source": "https://en.wikipedia.org/wiki/Iwokrama%20Forest",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Iwokrama_Rainforest,_Guyana_(12179378186).jpg"
+    },
+    {
+      "file": "assets/media/place-sr-central.jpg",
+      "kind": "place",
+      "id": "sr-central",
+      "source": "https://en.wikipedia.org/wiki/Central%20Suriname%20Nature%20Reserve",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Amazon_jungle_from_above.jpg"
+    },
+    {
+      "file": "assets/media/place-sr-paramaribo.png",
+      "kind": "place",
+      "id": "sr-paramaribo",
+      "source": "https://en.wikipedia.org/wiki/Paramaribo",
+      "license": "см. страницу файла Wikimedia Commons",
+      "file_commons": "Paramaribo_city_collage.png"
+    }
+  ]
+}

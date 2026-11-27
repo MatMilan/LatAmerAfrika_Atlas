@@ -1,0 +1,65 @@
+name: Автообновление данных
+
+on:
+  schedule:
+    - cron: '0 6 * * *'      # новости — ежедневно
+    - cron: '0 7 * * 1'      # должностные лица — еженедельно, понедельник
+    - cron: '0 8 15 1 *'     # население и экономика — ежегодно, 15 января
+  workflow_dispatch:
+    inputs:
+      task:
+        description: Задача
+        required: true
+        default: news
+        type: choice
+        options: [news, officials, indicators, geo, all]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Определить задачу по расписанию
+        id: task
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "task=${{ inputs.task }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 6 * * *" ]; then
+            echo "task=news" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 7 * * 1" ]; then
+            echo "task=officials" >> "$GITHUB_OUTPUT"
+          else
+            echo "task=indicators" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Обновить слой
+        env:
+          LIBRETRANSLATE_URL: ${{ secrets.LIBRETRANSLATE_URL }}
+          LIBRETRANSLATE_KEY: ${{ secrets.LIBRETRANSLATE_KEY }}
+        run: node scripts/update.mjs "${{ steps.task.outputs.task }}"
+
+      - name: Проверить структуру
+        run: node scripts/validate.mjs
+
+      - name: Закоммитить изменения
+        run: |
+          git config user.name  "atlas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data)" ]; then
+            git add data
+            git commit -m "data(${{ steps.task.outputs.task }}): автообновление $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "Изменений нет."
+          fi

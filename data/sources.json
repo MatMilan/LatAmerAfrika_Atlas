@@ -1,0 +1,435 @@
+{
+    "hierarchy": [
+        {
+            "t": "Официальные источники",
+            "d": "Конституции, правительства, национальные статистические ведомства, МИД и дипломатические представительства."
+        },
+        {
+            "t": "Международные организации",
+            "d": "ООН и её учреждения, Всемирный банк, МВФ, ЮНЕСКО, ВОЗ, Африканский союз, ОАГ, КАРИКОМ, CPLP."
+        },
+        {
+            "t": "Справочные издания",
+            "d": "Энциклопедии и крупные справочники для исторического контекста; не заменяют первичный источник."
+        }
+    ],
+    "countries": {
+        "br": {
+            "qid": "Q155",
+            "iso3": "BRA",
+            "official": "https://www.gov.br/planalto/pt-br",
+            "mfa": "https://www.gov.br/mre/pt-br",
+            "stats": "https://www.ibge.gov.br/",
+            "newsKeys": [
+                "brasil",
+                "brazil",
+                "brasília",
+                "lula",
+                "planalto"
+            ]
+        },
+        "pt": {
+            "qid": "Q45",
+            "iso3": "PRT",
+            "official": "https://www.portugal.gov.pt/",
+            "mfa": "https://www.portaldiplomatico.mne.gov.pt/",
+            "stats": "https://www.ine.pt/",
+            "newsKeys": [
+                "portugal",
+                "lisboa",
+                "montenegro",
+                "madeira"
+            ]
+        },
+        "ao": {
+            "qid": "Q916",
+            "iso3": "AGO",
+            "official": "https://governo.gov.ao/",
+            "mfa": "https://mirex.gov.ao/",
+            "stats": "https://www.ine.gov.ao/",
+            "newsKeys": [
+                "angola",
+                "luanda",
+                "lourenço",
+                "lobito"
+            ]
+        },
+        "mz": {
+            "qid": "Q1029",
+            "iso3": "MOZ",
+            "official": "https://www.portaldogoverno.gov.mz/",
+            "mfa": "https://www.minec.gov.mz/",
+            "stats": "https://www.ine.gov.mz/",
+            "newsKeys": [
+                "moçambique",
+                "mozambique",
+                "maputo",
+                "chapo",
+                "cabo delgado"
+            ]
+        },
+        "cv": {
+            "qid": "Q1011",
+            "iso3": "CPV",
+            "official": "https://www.governo.cv/",
+            "mfa": "https://www.mne.gov.cv/",
+            "stats": "https://ine.cv/",
+            "newsKeys": [
+                "cabo verde",
+                "cape verde",
+                "praia",
+                "neves"
+            ]
+        },
+        "gw": {
+            "qid": "Q1007",
+            "iso3": "GNB",
+            "official": "https://www.gov.gw/",
+            "mfa": "https://www.mne.gov.gw/",
+            "stats": "https://www.stat-guinebissau.com/",
+            "newsKeys": [
+                "guiné-bissau",
+                "guinea-bissau",
+                "bissau"
+            ]
+        },
+        "st": {
+            "qid": "Q1039",
+            "iso3": "STP",
+            "official": "https://www.gov.st/",
+            "mfa": "https://www.mne.gov.st/",
+            "stats": "https://ine.st/",
+            "newsKeys": [
+                "são tomé",
+                "sao tome",
+                "príncipe",
+                "vila nova"
+            ]
+        },
+        "gq": {
+            "qid": "Q983",
+            "iso3": "GNQ",
+            "official": "https://www.guineaecuatorialpress.com/",
+            "mfa": "https://www.maece.gq/",
+            "stats": "https://www.inege.gq/",
+            "newsKeys": [
+                "guinea ecuatorial",
+                "equatorial guinea",
+                "malabo",
+                "obiang"
+            ]
+        },
+        "tl": {
+            "qid": "Q574",
+            "iso3": "TLS",
+            "official": "https://www.timor-leste.gov.tl/",
+            "mfa": "https://mne.gov.tl/",
+            "stats": "https://www.statistics.gov.tl/",
+            "newsKeys": [
+                "timor",
+                "díli",
+                "dili",
+                "xanana"
+            ]
+        },
+        "ar": {
+            "qid": "Q414",
+            "iso3": "ARG",
+            "m49": "032",
+            "official": "https://www.casarosada.gob.ar/",
+            "mfa": "https://www.cancilleria.gob.ar/",
+            "stats": "https://www.indec.gob.ar/",
+            "newsKeys": [
+                "argentina",
+                "buenos aires",
+                "milei",
+                "patagonia"
+            ]
+        },
+        "cl": {
+            "qid": "Q298",
+            "iso3": "CHL",
+            "m49": "152",
+            "official": "https://www.gob.cl/",
+            "mfa": "https://www.minrel.gob.cl/",
+            "stats": "https://www.ine.gob.cl/",
+            "newsKeys": [
+                "chile",
+                "santiago",
+                "atacama",
+                "rapa nui"
+            ]
+        },
+        "pe": {
+            "qid": "Q419",
+            "iso3": "PER",
+            "m49": "604",
+            "official": "https://www.gob.pe/",
+            "mfa": "https://www.rree.gob.pe/",
+            "stats": "https://www.inei.gob.pe/",
+            "newsKeys": [
+                "perú",
+                "peru",
+                "lima",
+                "machu picchu",
+                "cusco"
+            ]
+        },
+        "co": {
+            "qid": "Q739",
+            "iso3": "COL",
+            "m49": "170",
+            "official": "https://www.presidencia.gov.co/",
+            "mfa": "https://www.cancilleria.gov.co/",
+            "stats": "https://www.dane.gov.co/",
+            "newsKeys": [
+                "colombia",
+                "bogotá",
+                "bogota",
+                "medellín",
+                "caribe colombiano"
+            ]
+        },
+        "ec": {
+            "qid": "Q736",
+            "iso3": "ECU",
+            "m49": "218",
+            "official": "https://www.presidencia.gob.ec/",
+            "mfa": "https://www.cancilleria.gob.ec/",
+            "stats": "https://www.ecuadorencifras.gob.ec/",
+            "newsKeys": [
+                "ecuador",
+                "quito",
+                "guayaquil",
+                "galápagos",
+                "galapagos"
+            ]
+        },
+        "bo": {
+            "qid": "Q750",
+            "iso3": "BOL",
+            "m49": "068",
+            "official": "https://www.presidencia.gob.bo/",
+            "mfa": "https://www.cancilleria.gob.bo/",
+            "stats": "https://www.ine.gob.bo/",
+            "newsKeys": [
+                "bolivia",
+                "la paz",
+                "sucre",
+                "uyuni",
+                "altiplano"
+            ]
+        },
+        "py": {
+            "qid": "Q733",
+            "iso3": "PRY",
+            "m49": "600",
+            "official": "https://www.presidencia.gov.py/",
+            "mfa": "https://www.mre.gov.py/",
+            "stats": "https://www.ine.gov.py/",
+            "newsKeys": [
+                "paraguay",
+                "asunción",
+                "asuncion",
+                "itaipú",
+                "guaraní"
+            ]
+        },
+        "uy": {
+            "qid": "Q77",
+            "iso3": "URY",
+            "m49": "858",
+            "official": "https://www.presidencia.gub.uy/",
+            "mfa": "https://www.mrree.gub.uy/",
+            "stats": "https://www.ine.gub.uy/",
+            "newsKeys": [
+                "uruguay",
+                "montevideo",
+                "río de la plata",
+                "orsi"
+            ]
+        },
+        "ve": {
+            "qid": "Q717",
+            "iso3": "VEN",
+            "m49": "862",
+            "official": "https://www.presidencia.gob.ve/",
+            "mfa": "https://mppre.gob.ve/",
+            "stats": "https://www.ine.gob.ve/",
+            "newsKeys": [
+                "venezuela",
+                "caracas",
+                "orinoco",
+                "pdvsa"
+            ]
+        },
+        "gy": { "qid": "Q734", "iso3": "GUY", "m49": "328", "official": "https://presidency.gov.gy/", "mfa": "https://www.minfor.gov.gy/", "stats": "https://statisticsguyana.gov.gy/", "newsKeys": ["guyana", "georgetown", "kaieteur", "essequibo", "stabroek"] },
+        "sr": { "qid": "Q730", "iso3": "SUR", "m49": "740", "official": "https://gov.sr/", "mfa": "https://www.gov.sr/", "stats": "https://statistics-suriname.org/", "newsKeys": ["suriname", "paramaribo", "sranan", "nickerie"] },
+        "mx": { "qid": "Q96", "iso3": "MEX", "m49": "484", "official": "https://www.gob.mx/presidencia", "mfa": "https://www.gob.mx/sre", "stats": "https://www.inegi.org.mx/", "newsKeys": ["méxico", "mexico", "cdmx", "sheinbaum", "pemex", "yucatán"] },
+        "bz": { "qid": "Q242", "iso3": "BLZ", "m49": "084", "official": "https://www.pressoffice.gov.bz/", "mfa": "https://mfa.gov.bz/", "stats": "https://sib.org.bz/", "newsKeys": ["belize", "belmopan", "garifuna", "barrier reef"] },
+        "gt": { "qid": "Q774", "iso3": "GTM", "m49": "320", "official": "https://www.guatemala.gob.gt/", "mfa": "https://www.minex.gob.gt/", "stats": "https://www.ine.gob.gt/", "newsKeys": ["guatemala", "quetzal", "atitlán", "tikal", "arévalo"] },
+        "hn": { "qid": "Q783", "iso3": "HND", "m49": "340", "official": "https://www.presidencia.gob.hn/", "mfa": "https://www.sre.gob.hn/", "stats": "https://ine.gob.hn/", "newsKeys": ["honduras", "tegucigalpa", "lempira", "roatán", "copán"] },
+        "sv": { "qid": "Q792", "iso3": "SLV", "m49": "222", "official": "https://www.presidencia.gob.sv/", "mfa": "https://rree.gob.sv/", "stats": "https://www.bcr.gob.sv/", "newsKeys": ["el salvador", "san salvador", "bukele", "pupusa"] },
+        "ni": { "qid": "Q811", "iso3": "NIC", "m49": "558", "official": "https://www.presidencia.gob.ni/", "mfa": "https://www.cancilleria.gob.ni/", "stats": "https://www.inide.gob.ni/", "newsKeys": ["nicaragua", "managua", "ometepe", "córdoba", "bosawás"] },
+        "cr": { "qid": "Q800", "iso3": "CRI", "m49": "188", "official": "https://www.presidencia.go.cr/", "mfa": "https://www.rree.go.cr/", "stats": "https://inec.cr/", "newsKeys": ["costa rica", "san josé", "colón", "monteverde", "arenal"] },
+        "pa": { "qid": "Q804", "iso3": "PAN", "m49": "591", "official": "https://www.presidencia.gob.pa/", "mfa": "https://www.mire.gob.pa/", "stats": "https://www.inec.gob.pa/", "newsKeys": ["panamá", "panama", "canal", "colón", "mulino", "darién"] },
+        "cu": { "qid": "Q241", "iso3": "CUB", "m49": "192", "official": "https://www.presidencia.gob.cu/", "mfa": "https://www.minrex.gob.cu/", "stats": "https://www.onei.gob.cu/", "newsKeys": ["cuba", "habana", "la habana", "díaz-canel", "cubana"] },
+        "ht": { "qid": "Q790", "iso3": "HTI", "m49": "332", "official": "https://primature.gouv.ht/", "mfa": "https://mae.gouv.ht/", "stats": "https://ihsi.gouv.ht/", "newsKeys": ["haïti", "haiti", "port-au-prince", "ayiti", "gourde"] },
+        "do": { "qid": "Q786", "iso3": "DOM", "m49": "214", "official": "https://www.presidencia.gob.do/", "mfa": "https://mirex.gob.do/", "stats": "https://www.one.gob.do/", "newsKeys": ["dominicana", "santo domingo", "abinader", "punta cana", "merengue"] },
+        "jm": { "qid": "Q766", "iso3": "JAM", "m49": "388", "official": "https://opm.gov.jm/", "mfa": "https://mfaft.gov.jm/", "stats": "https://statinja.gov.jm/", "newsKeys": ["jamaica", "kingston", "reggae", "montego", "patois"] },
+        "tt": { "qid": "Q754", "iso3": "TTO", "m49": "780", "official": "https://www.opm.gov.tt/", "mfa": "https://foreign.gov.tt/", "stats": "https://cso.gov.tt/", "newsKeys": ["trinidad", "tobago", "port of spain", "soca", "carnival"] },
+        "bs": { "qid": "Q778", "iso3": "BHS", "m49": "044", "official": "https://www.bahamas.gov.bs/", "mfa": "https://mofa.gov.bs/", "stats": "https://stats.gov.bs/", "newsKeys": ["bahamas", "nassau", "exuma", "abaco", "junkanoo"] },
+        "bb": { "qid": "Q244", "iso3": "BRB", "m49": "052", "official": "https://www.gov.bb/", "mfa": "https://www.foreign.gov.bb/", "stats": "https://stats.gov.bb/", "newsKeys": ["barbados", "bridgetown", "bajan", "mottley", "crop over"] },
+        "ag": { "qid": "Q781", "iso3": "ATG", "m49": "028", "official": "https://ab.gov.ag/", "mfa": "https://foreignaffairs.gov.ag/", "stats": "https://statistics.gov.ag/", "newsKeys": ["antigua", "barbuda", "saint john's", "browne", "dockyard"] },
+        "dm": { "qid": "Q784", "iso3": "DMA", "m49": "212", "official": "https://www.dominica.gov.dm/", "mfa": "https://foreignaffairs.gov.dm/", "stats": "https://www.dominica.gov.dm/", "newsKeys": ["dominica", "roseau", "kalinago", "skerrit", "boiling lake"] },
+        "gd": { "qid": "Q769", "iso3": "GRD", "m49": "308", "official": "https://www.gov.gd/", "mfa": "https://mofa.gov.gd/", "stats": "https://stats.gov.gd/", "newsKeys": ["grenada", "saint george", "nutmeg", "carriacou", "spice mas"] },
+        "kn": { "qid": "Q763", "iso3": "KNA", "m49": "659", "official": "https://www.gov.kn/", "mfa": "https://mfa.gov.kn/", "stats": "https://www.stats.gov.kn/", "newsKeys": ["saint kitts", "st kitts", "nevis", "basseterre", "brimstone"] },
+        "lc": { "qid": "Q760", "iso3": "LCA", "m49": "662", "official": "https://www.govt.lc/", "mfa": "https://www.govt.lc/", "stats": "https://stats.gov.lc/", "newsKeys": ["saint lucia", "st lucia", "castries", "pitons", "pierre", "kweyol"] },
+        "vc": { "qid": "Q757", "iso3": "VCT", "m49": "670", "official": "https://www.gov.vc/", "mfa": "https://foreign.gov.vc/", "stats": "https://stats.gov.vc/", "newsKeys": ["saint vincent", "st vincent", "grenadines", "kingstown", "soufriere", "bequia"] },
+        "pr": { "qid": "Q1183", "iso3": "PRI", "m49": "630", "official": "https://www.fortaleza.pr.gov/", "mfa": "https://www.estado.pr.gov/", "stats": "https://estadisticas.pr/", "newsKeys": ["puerto rico", "san juan", "boricua", "vieques", "yunque", "culebra"] },
+        "vi": { "qid": "Q11703", "iso3": "VIR", "m49": "850", "official": "https://www.vi.gov/", "mfa": "https://www.vi.gov/", "stats": "https://www.usvi.gov/", "newsKeys": ["virgin islands", "st. thomas", "st. croix", "charlotte amalie"] },
+        "vg": { "qid": "Q25305", "iso3": "VGB", "m49": "092", "official": "https://bvi.gov.vg/", "mfa": "https://bvi.gov.vg/", "stats": "https://bvi.gov.vg/", "newsKeys": ["british virgin islands", "tortola", "road town", "virgin gorda"] },
+        "mq": { "qid": "Q17054", "iso3": "MTQ", "m49": "474", "official": "https://www.collectivitedemartinique.mq/", "mfa": "https://www.diplomatie.gouv.fr/", "stats": "https://www.insee.fr/", "newsKeys": ["martinique", "fort-de-france", "pelée", "creole"] },
+        "gp": { "qid": "Q17012", "iso3": "GLP", "m49": "312", "official": "https://www.regionguadeloupe.fr/", "mfa": "https://www.diplomatie.gouv.fr/", "stats": "https://www.insee.fr/", "newsKeys": ["guadeloupe", "basse-terre", "pointe-à-pitre", "soufrière"] },
+        "ms": { "qid": "Q13353", "iso3": "MSR", "m49": "500", "official": "https://www.gov.ms/", "mfa": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office", "stats": "https://www.gov.ms/", "newsKeys": ["montserrat", "brades", "plymouth", "soufrière hills"] },
+        "dz": { "qid": "Q262", "iso3": "DZA", "m49": "012", "official": "https://www.el-mouradia.dz/", "mfa": "https://www.mae.gov.dz/", "stats": "https://www.ons.dz/", "newsKeys": ["algérie", "algeria", "alger", "algiers", "tassili", "sonatrach"] },
+        "eg": { "qid": "Q79", "iso3": "EGY", "m49": "818", "official": "https://www.presidency.eg/", "mfa": "https://www.mfa.gov.eg/", "stats": "https://www.capmas.gov.eg/", "newsKeys": ["egypt", "cairo", "misr", "nile", "suez", "luxor", "giza"] },
+        "ly": { "qid": "Q1016", "iso3": "LBY", "m49": "434", "official": "https://gov.ly/", "mfa": "https://foreign.gov.ly/", "stats": "https://bsc.ly/", "newsKeys": ["libya", "libye", "tripoli", "benghazi", "fezzan"] },
+        "ma": { "qid": "Q1028", "iso3": "MAR", "m49": "504", "official": "https://www.maroc.ma/", "mfa": "https://www.diplomatie.ma/", "stats": "https://www.hcp.ma/", "newsKeys": ["maroc", "morocco", "rabat", "casablanca", "atlas", "marrakech"] },
+        "sd": { "qid": "Q1049", "iso3": "SDN", "m49": "729", "official": "https://www.presidency.gov.sd/", "mfa": "https://mfa.gov.sd/", "stats": "https://cbs.gov.sd/", "newsKeys": ["sudan", "soudan", "khartoum", "nile", "meroe", "gum arabic"] },
+        "tn": { "qid": "Q948", "iso3": "TUN", "m49": "788", "official": "https://www.presidence.tn/", "mfa": "https://www.diplomatie.gov.tn/", "stats": "https://www.ins.tn/", "newsKeys": ["tunisie", "tunisia", "tunis", "carthage", "kairouan", "djerba"] },
+        "bw": { "qid": "Q963", "iso3": "BWA", "m49": "072", "official": "https://www.gov.bw/", "mfa": "https://www.gov.bw/", "stats": "https://www.statsbots.org.bw/", "newsKeys": ["botswana", "gaborone", "okavango", "kalahari", "pula", "debswana"] },
+        "ls": { "qid": "Q1013", "iso3": "LSO", "m49": "426", "official": "https://www.gov.ls/", "mfa": "https://foreign.gov.ls/", "stats": "https://www.bos.gov.ls/", "newsKeys": ["lesotho", "maseru", "basotho", "maloti", "sehlabathebe"] },
+        "na": { "qid": "Q1030", "iso3": "NAM", "m49": "516", "official": "https://www.opm.gov.na/", "mfa": "https://mfa.gov.na/", "stats": "https://nsa.org.na/", "newsKeys": ["namibia", "windhoek", "namib", "etosha", "sossusvlei", "walvis"] },
+        "sz": { "qid": "Q1050", "iso3": "SWZ", "m49": "748", "official": "https://www.gov.sz/", "mfa": "https://www.gov.sz/", "stats": "https://www.gov.sz/", "newsKeys": ["eswatini", "swaziland", "mbabane", "lobamba", "swati", "hlane"] },
+        "za": { "qid": "Q258", "iso3": "ZAF", "m49": "710", "official": "https://www.thepresidency.gov.za/", "mfa": "https://www.dirco.gov.za/", "stats": "https://www.statssa.gov.za/", "newsKeys": ["south africa", "pretoria", "cape town", "johannesburg", "kwazulu", "drakensberg"] },
+        "bj": { "qid": "Q962", "iso3": "BEN", "m49": "204", "official": "https://www.gouv.bj/", "mfa": "https://diplomatie.gouv.bj/", "stats": "https://instad.bj/", "newsKeys": ["bénin", "benin", "cotonou", "porto-novo", "abomey", "ouidah"] },
+        "bf": { "qid": "Q965", "iso3": "BFA", "m49": "854", "official": "https://www.gouvernement.gov.bf/", "mfa": "https://www.diplomatie.gov.bf/", "stats": "https://www.insd.bf/", "newsKeys": ["burkina", "ouagadougou", "sahel", "bobo", "loropéni"] },
+        "ci": { "qid": "Q1008", "iso3": "CIV", "m49": "384", "official": "https://www.presidence.ci/", "mfa": "https://diplomatie.gouv.ci/", "stats": "https://www.ins.ci/", "newsKeys": ["côte d'ivoire", "ivory coast", "abidjan", "yamoussoukro", "cacao", "bassam"] },
+        "gm": { "qid": "Q1005", "iso3": "GMB", "m49": "270", "official": "https://presidency.gov.gm/", "mfa": "https://mofa.gov.gm/", "stats": "https://www.gbosdata.org/", "newsKeys": ["gambia", "banjul", "serrekunda", "kunta kinteh", "kora"] },
+        "gh": { "qid": "Q117", "iso3": "GHA", "m49": "288", "official": "https://presidency.gov.gh/", "mfa": "https://mfa.gov.gh/", "stats": "https://statsghana.gov.gh/", "newsKeys": ["ghana", "accra", "kumasi", "ashanti", "cocoa", "volta", "cape coast"] },
+        "gn": { "qid": "Q1006", "iso3": "GIN", "m49": "324", "official": "https://presidence.gov.gn/", "mfa": "https://mae.gov.gn/", "stats": "https://www.stat-guinee.org/", "newsKeys": ["guinée", "guinea", "conakry", "fouta", "nimba", "simandou"] },
+        "lr": { "qid": "Q1014", "iso3": "LBR", "m49": "430", "official": "https://www.emansion.gov.lr/", "mfa": "https://mfa.gov.lr/", "stats": "https://www.lisgis.net/", "newsKeys": ["liberia", "monrovia", "montserrado", "sapo", "nimba"] },
+        "ml": { "qid": "Q912", "iso3": "MLI", "m49": "466", "official": "https://primature.ml/", "mfa": "https://diplomatie.gov.ml/", "stats": "https://instat.gov.ml/", "newsKeys": ["mali", "bamako", "tombouctou", "timbuktu", "djenné", "dogon", "mopti"] },
+        "mr": { "qid": "Q1025", "iso3": "MRT", "m49": "478", "official": "https://primature.gov.mr/", "mfa": "https://diplomatie.gov.mr/", "stats": "https://ons.mr/", "newsKeys": ["mauritanie", "mauritania", "nouakchott", "chinguetti", "arguin", "snim"] },
+        "ne": { "qid": "Q1032", "iso3": "NER", "m49": "562", "official": "https://presidence.ne/", "mfa": "https://diplomatie.gouv.ne/", "stats": "https://www.stat-niger.org/", "newsKeys": ["niger", "niamey", "agadez", "aïr", "ténéré", "zinder"] },
+        "ng": { "qid": "Q1033", "iso3": "NGA", "m49": "566", "official": "https://statehouse.gov.ng/", "mfa": "https://mfa.gov.ng/", "stats": "https://nigerianstat.gov.ng/", "newsKeys": ["nigeria", "abuja", "lagos", "kano", "niger delta", "nollywood", "sukur"] },
+        "sn": { "qid": "Q1041", "iso3": "SEN", "m49": "686", "official": "https://www.presidence.sn/", "mfa": "https://www.diplomatie.gouv.sn/", "stats": "https://www.ansd.sn/", "newsKeys": ["sénégal", "senegal", "dakar", "gorée", "saint-louis", "casamance", "saloum"] },
+        "sl": { "qid": "Q1044", "iso3": "SLE", "m49": "694", "official": "https://statehouse.gov.sl/", "mfa": "https://mfaic.gov.sl/", "stats": "https://www.statistics.sl/", "newsKeys": ["sierra leone", "freetown", "bunce", "tacugama", "gola"] },
+        "tg": { "qid": "Q945", "iso3": "TGO", "m49": "768", "official": "https://primature.gouv.tg/", "mfa": "https://diplomatie.gouv.tg/", "stats": "https://inseed.tg/", "newsKeys": ["togo", "lomé", "lome", "koutammakou", "kara", "atacora"] },
+        "cm": { "qid": "Q1009", "iso3": "CMR", "m49": "120", "official": "https://www.prc.cm/", "mfa": "https://www.diplomatie.cm/", "stats": "https://ins-cameroun.cm/", "newsKeys": ["cameroun", "cameroon", "yaoundé", "douala", "waza", "sanaga", "dja"] },
+        "cf": { "qid": "Q929", "iso3": "CAF", "m49": "140", "official": "https://www.presidence.cf/", "mfa": "https://diplomatie.gouv.cf/", "stats": "https://www.icasees.org/", "newsKeys": ["centrafrique", "central african", "bangui", "oubangui", "dzanga", "sangha"] },
+        "td": { "qid": "Q657", "iso3": "TCD", "m49": "148", "official": "https://presidence.td/", "mfa": "https://diplomatie.gouv.td/", "stats": "https://www.inseed.td/", "newsKeys": ["tchad", "chad", "n'djamena", "ndjamena", "ouneïanga", "ennedi", "zakouma", "lac tchad"] },
+        "cg": { "qid": "Q971", "iso3": "COG", "m49": "178", "official": "https://presidence.cg/", "mfa": "https://diplomatie.gouv.cg/", "stats": "https://ins-congo.cg/", "newsKeys": ["congo-brazzaville", "brazzaville", "pointe-noire", "odjala", "odzala", "kouilou"] },
+        "cd": { "qid": "Q974", "iso3": "COD", "m49": "180", "official": "https://www.presidence.cd/", "mfa": "https://diplomatie.gouv.cd/", "stats": "https://ins.cd/", "newsKeys": ["rd congo", "drc", "congo-kinshasa", "kinshasa", "lubumbashi", "virunga", "okapi", "cobalt", "kivu"] },
+        "ga": { "qid": "Q1000", "iso3": "GAB", "m49": "266", "official": "https://presidence.ga/", "mfa": "https://diplomatie.gouv.ga/", "stats": "https://www.statgabon.ga/", "newsKeys": ["gabon", "libreville", "lopé", "ivindo", "ogooué", "moanda", "port-gentil"] },
+        "km": { "qid": "Q970", "iso3": "COM", "m49": "174", "official": "https://beit-salam.km/", "mfa": "https://diplomatie.gouv.km/", "stats": "https://inseed-comores.org/", "newsKeys": ["comores", "comoros", "moroni", "anjouan", "mohéli", "karthala", "ngazidja"] },
+        "dj": { "qid": "Q977", "iso3": "DJI", "m49": "262", "official": "https://www.presidence.dj/", "mfa": "https://www.diplomatie.dj/", "stats": "https://www.instad.dj/", "newsKeys": ["djibouti", "tadjourah", "assal", "obock", "bab-el-mandeb", "doraleh"] },
+        "mg": { "qid": "Q1019", "iso3": "MDG", "m49": "450", "official": "https://www.presidence.gov.mg/", "mfa": "https://www.diplomatie.gov.mg/", "stats": "https://www.instat.mg/", "newsKeys": ["madagascar", "antananarivo", "toamasina", "tsingy", "baobab", "vanille", "lemur"] },
+        "mu": { "qid": "Q1027", "iso3": "MUS", "m49": "480", "official": "https://president.govmu.org/", "mfa": "https://foreign.govmu.org/", "stats": "https://statsmauritius.govmu.org/", "newsKeys": ["mauritius", "maurice", "port louis", "chagos", "le morne", "aapravasi", "rodrigues"] },
+        "sc": { "qid": "Q1042", "iso3": "SYC", "m49": "690", "official": "https://www.statehouse.gov.sc/", "mfa": "https://www.mfa.gov.sc/", "stats": "https://www.nbs.gov.sc/", "newsKeys": ["seychelles", "victoria", "mahé", "praslin", "aldabra", "vallée de mai", "la digue"] },
+        "so": { "qid": "Q1045", "iso3": "SOM", "m49": "706", "official": "https://villa.gov.so/", "mfa": "https://mfa.gov.so/", "stats": "https://snbs.gov.so/", "newsKeys": ["somalia", "soomaaliya", "mogadishu", "berbera", "bosaso", "laas geel", "puntland"] },
+        "er": { "qid": "Q986", "iso3": "ERI", "m49": "232", "official": "https://www.shabait.com/", "mfa": "https://www.shabait.com/", "stats": "https://www.nsoe.gov.er/", "newsKeys": ["eritrea", "asmara", "massawa", "dahlak", "nakfa", "bisha"] },
+        "et": { "qid": "Q115", "iso3": "ETH", "m49": "231", "official": "https://www.pmo.gov.et/", "mfa": "https://mfa.gov.et/", "stats": "https://www.statsethiopia.gov.et/", "newsKeys": ["ethiopia", "addis ababa", "lalibela", "simien", "aksum", "axum", "gondar", "gerd", "teff"] },
+        "bi": { "qid": "Q967", "iso3": "BDI", "m49": "108", "official": "https://presidence.gov.bi/", "mfa": "https://diplomatie.gov.bi/", "stats": "https://isteebu.bi/", "newsKeys": ["burundi", "bujumbura", "gitega", "tanganika", "kivu"] },
+        "ke": { "qid": "Q114", "iso3": "KEN", "m49": "404", "official": "https://www.president.go.ke/", "mfa": "https://www.mfa.go.ke/", "stats": "https://knbs.or.ke/", "newsKeys": ["kenya", "nairobi", "masai mara", "serengeti", "tsavo", "turkana", "maasai"] },
+        "mw": { "qid": "Q1020", "iso3": "MWI", "m49": "454", "official": "https://www.statehouse.gov.mw/", "mfa": "https://www.mfa.gov.mw/", "stats": "https://www.nsomalawi.mw/", "newsKeys": ["malawi", "lilongwe", "blantyre", "lake malawi", "nyasa", "mulanje"] },
+        "rw": { "qid": "Q1037", "iso3": "RWA", "m49": "646", "official": "https://www.gov.rw/", "mfa": "https://www.minaffet.gov.rw/", "stats": "https://www.statistics.gov.rw/", "newsKeys": ["rwanda", "kigali", "virunga", "gorilla", "kivu", "parc"] },
+        "tz": { "qid": "Q924", "iso3": "TZA", "m49": "834", "official": "https://ikulu.go.tz/", "mfa": "https://www.foreign.go.tz/", "stats": "https://www.nbs.go.tz/", "newsKeys": ["tanzania", "dar es salaam", "dodoma", "zanzibar", "serengeti", "kilimanjaro", "ngorongoro"] },
+        "ug": { "qid": "Q1036", "iso3": "UGA", "m49": "800", "official": "https://www.statehouse.go.ug/", "mfa": "https://www.mofa.go.ug/", "stats": "https://www.ubos.org/", "newsKeys": ["uganda", "kampala", "victoria", "gorilla", "bwindi", "rwenzori", "murchison"] },
+        "ss": { "qid": "Q958", "iso3": "SSD", "m49": "728", "official": "https://goss.org/", "mfa": "https://mofaic.gov.ss/", "stats": "https://www.ssnb.org.ss/", "newsKeys": ["south sudan", "juba", "nile", "sudd", "malakal", "bor"] },
+        "zm": { "qid": "Q953", "iso3": "ZMB", "m49": "894", "official": "https://www.statehouse.gov.zm/", "mfa": "https://www.mfa.gov.zm/", "stats": "https://www.zamstats.gov.zm/", "newsKeys": ["zambia", "lusaka", "victoria falls", "kafue", "copperbelt", "luangwa"] },
+        "zw": { "qid": "Q954", "iso3": "ZWE", "m49": "716", "official": "https://www.zim.gov.zw/", "mfa": "https://www.zimfa.gov.zw/", "stats": "https://www.zimstat.co.zw/", "newsKeys": ["zimbabwe", "harare", "victoria falls", "matopos", "great zimbabwe", "kariba"] }
+    },
+    "feeds": [
+        {
+            "id": "agencia-brasil",
+            "title": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+            "lang": "pt",
+            "enabled": true
+        },
+        {
+            "id": "allafrica",
+            "title": "AllAfrica",
+            "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+            "lang": "en",
+            "enabled": true
+        },
+        {
+            "id": "un-pt",
+            "title": "UN News — Português",
+            "url": "https://news.un.org/feed/subscribe/pt/news/all/rss.xml",
+            "lang": "pt",
+            "enabled": true
+        },
+        {
+            "id": "un-africa",
+            "title": "UN News — Africa",
+            "url": "https://news.un.org/feed/subscribe/en/news/region/africa/rss.xml",
+            "lang": "en",
+            "enabled": true
+        },
+        {
+            "id": "un-americas",
+            "title": "UN News — Américas",
+            "url": "https://news.un.org/feed/subscribe/es/news/region/americas/rss.xml",
+            "lang": "es",
+            "enabled": true
+        },
+        {
+            "id": "bbc-br",
+            "title": "BBC News Brasil",
+            "url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+            "lang": "pt",
+            "enabled": true
+        },
+        {
+            "id": "bbc-africa",
+            "title": "BBC News Africa",
+            "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+            "lang": "en",
+            "enabled": true
+        }
+    ],
+    "wikidata": {
+        "endpoint": "https://query.wikidata.org/sparql",
+        "userAgent": "AtlasEducacional/1.0 (educational reference; contact via repository issues)",
+        "properties": {
+            "headOfState": "P35",
+            "headOfGovernment": "P6"
+        },
+        "foreignMinisterOffice": {}
+    },
+    "worldBank": {
+        "endpoint": "https://api.worldbank.org/v2",
+        "indicators": [
+            "SP.POP.TOTL",
+            "NY.GDP.MKTP.CD",
+            "NY.GDP.PCAP.CD",
+            "SP.URB.TOTL.IN.ZS",
+            "SP.DYN.LE00.IN",
+            "SL.UEM.TOTL.ZS"
+        ]
+    },
+    "geo": {
+        "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+        "simplifyTolerance": 0.06,
+        "precision": 3
+    },
+  "newsPolicy": {
+    "perCountry": 8,
+    "maxAgeDays": 30,
+    "denylist": ["graphic", "gore", "beheading", "mutilation", "explicit", "nude", "massacre footage"],
+    "sensitive": ["gang", "gangs", "cartel", "kidnap", "kidnapping", "abduction", "shootout", "gunmen", "homicide", "murder", "lynching", "death toll", "body count", "mass grave", "trafficking", "narcotics", "cocaine seizure", "drug bust", "sexual assault", "rape", "abuse footage", "pandilla", "narcotráfico", "sicariato", "asesinato", "secuestro", "bandas", "fusilamiento", "lynchage", "assassinat", "enlèvement", "militia", "militias", "warlord", "atrocity", "atrocities", "ethnic cleansing", "genocide footage", "massacre", "slaughter", "beheaded", "dismember", "starvation deaths", "famine deaths", "child soldiers", "rape as weapon", "milice", "milices", "charnier", "exactions", "nettoyage ethnique", "coups de feu", "milيشيا", "مجزرة", "ميليشيا", "coup d'état", "junta", "shelling", "airstrike casualties", "sniper", "landmine", "IED", "jihadist", "jihadists", "jihadiste", "jihadistes", "djihad", "insurgent", "insurgency", "insurrection", "putsch", "coup attempt", "junta", "boko haram", "iswap", "aqmi", "jnim", "wagner", "africa corps", "banditry", "bandits", "cattle rustling", "herder", "vigilante", "excision", "fgm", "female genital", "child marriage", "child labour", "child labor", "travail des enfants", "forced labour", "esclavage", "slavery", "witch camp", "witchcraft accusation", "ritual killing", "ebola death", "lassa death", "cholera deaths", "abattoir", "charnier", "exactions", "milice", "enlèvement", "séquestration", "attaque armée", "assaillant", "m23", "adf", "fdlr", "cpc", "seleka", "anti-balaka", "armed group", "armed groups", "groupes armés", "rébellion", "rebel offensive", "anglophone crisis", "ambazonia", "iswap lake chad", "lake chad attack", "sexual violence", "conflict-related sexual", "violences sexuelles", "viol sexuel", "conflict minerals", "minerais de conflit", "minerals de conflit", "blood diamond", "blood cobalt", "artisanal mining death", "mine collapse", "child miner", "enfants dans les mines", "displaced camp", "idp camp deaths", "déplacés", "nyiragongo eruption deaths", "cholera outbreak deaths", "ebola case", "massacre", "tuerie", "cannibalism", "ritual murder", "witchcraft killing", "al-shabaab", "al shabaab", "shabaab", "houthi", "bab-el-mandeb attack", "red sea attack", "piracy", "pirate", "hijack", "national service forced", "indefinite conscription", "forced conscription", "tigray", "amhara militia", "oromo militia", "fano", "gerd dispute", "state of emergency", "kere", "dahalo", "cattle raiding", "cattle rustlers", "secession", "somaliland recognition", "chagos removal", "chagossians deported", "coup", "putsch", "assoumani crisis", "rosewood trafficking", "illegal logging", "vanilla theft", "cyclone deaths", "famine deaths", "starvation", "drought deaths", "mass displacement", "genocide rwanda", "gacaca", "rwanda 1994", "interahamwe", "rtlm", "génocide des tutsi", "génocide rwandais", "lord's resistance army", "lra", "joseph kony", "army of god", "karamojong cattle raid", "cattle rustling deaths", "land reform zimbabwe", "farm invasions", "hyperinflation", "gideon oroko", "nuer dinka massacre", "bentiu massacre", "bor massacre", "malakal massacre", "unity state massacre", "election violence kenya", "kenya 2007 violence", "odm violence", "pnu violence", "slum violence nairobi", "kisumu violence", "kisii violence", "eldoret burning", "church burning kenya"],
+    "categories": ["политика", "экономика", "общество", "наука", "культура", "спорт", "погода", "чрезвычайные ситуации"]
+  },
+    "translation": {
+        "provider": "auto",
+        "envUrl": "LIBRETRANSLATE_URL",
+        "envKey": "LIBRETRANSLATE_KEY",
+        "target": "ru",
+        "mymemory": true,
+        "budgetChars": 4500
+    }
+}

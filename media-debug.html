@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <title>Диагностика медиа — Атлас</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        body {
+            font: 14px/1.55 ui-sans-serif, system-ui, sans-serif;
+            margin: 0;
+            padding: 26px;
+            background: #f7f2e7;
+            color: #12262e
+        }
+
+        h1 {
+            font: 600 28px Georgia, serif;
+            margin: 0 0 6px
+        }
+
+        .box {
+            background: #fffdf7;
+            border: 1px solid #ddd1bb;
+            border-radius: 14px;
+            padding: 16px;
+            margin: 14px 0
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12.5px
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 7px 8px;
+            border-bottom: 1px solid #eee3d0;
+            vertical-align: top;
+            word-break: break-all
+        }
+
+        th {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: .08em;
+            color: #63757c
+        }
+
+        .ok {
+            color: #2f7d4f;
+            font-weight: 700
+        }
+
+        .no {
+            color: #b23a34;
+            font-weight: 700
+        }
+
+        code {
+            background: #f0e9db;
+            padding: 1px 5px;
+            border-radius: 5px
+        }
+
+        button {
+            font: inherit;
+            padding: 9px 15px;
+            border-radius: 10px;
+            border: 1px solid #ddd1bb;
+            background: #0b2f42;
+            color: #fff;
+            cursor: pointer
+        }
+
+        img.probe {
+            width: 54px;
+            height: 36px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 1px solid #ddd1bb
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Диагностика медиа</h1>
+    <p>Проверяет загрузку JSON и доступность каждого файла так, как это делает браузер.</p>
+    <div class="box" id="state">Загрузка…</div>
+    <div class="box"><button id="run">Проверить все ссылки</button> <span id="sum"></span></div>
+    <div class="box">
+        <table>
+            <thead>
+                <tr>
+                    <th>Объект</th>
+                    <th>Ссылка</th>
+                    <th>HTTP</th>
+                    <th>Тип</th>
+                    <th>Превью</th>
+                </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+        </table>
+    </div>
+    <script type="module">
+        import { loadMedia, mediaState, sourcesFor } from './js/media.js';
+        import { jget } from './js/data.js';
+        const $ = id => document.getElementById(id);
+        await loadMedia(true);
+        const st = mediaState();
+        let raw = null, rawErr = null;
+        try { raw = await jget('media.json', { fresh: true }); } catch (e) { rawErr = e.message; }
+        $('state').innerHTML = `<b>media.json:</b> ${rawErr ? `<span class="no">не загрузился — ${rawErr}</span>` : `<span class="ok">загружен</span>`}
+ · стран: ${st.countries} · персоналий: ${st.people} · мест: ${st.places}<br>
+<b>Пример записи br:</b> <code>${raw?.countries?.br ? JSON.stringify(raw.countries.br).slice(0, 300) : 'запись отсутствует'}</code>`;
+        $('run').onclick = async () => {
+            $('run').disabled = true; $('rows').innerHTML = ''; let ok = 0, no = 0;
+            const specs = [];
+            for (const iso of Object.keys(raw?.countries || {})) { specs.push({ kind: 'flag', key: iso, title: iso + ' флаг' }); specs.push({ kind: 'coat', key: iso, title: iso + ' герб' }); }
+            let t; try { t = await jget('tourism.json', { fresh: true }); } catch { t = { items: [] }; }
+            for (const p of t.items) specs.push({ kind: 'place', key: p.id, title: p.name });
+            for (const n of Object.keys(raw?.people || {})) specs.push({ kind: 'person', key: n, title: n });
+            for (const s of specs) {
+                const res = await sourcesFor(s);
+                for (const u of res.urls) {
+                    let status = '—', type = '';
+                    try { const r = await fetch(u, { cache: 'no-store' }); status = r.status; type = r.headers.get('content-type') || ''; } catch (e) { status = 'ERR ' + e.message; }
+                    const good = status === 200;
+                    good ? ok++ : no++;
+                    if (good) break;
+                    $('rows').insertAdjacentHTML('beforeend', `<tr><td>${s.title}</td><td><code>${u}</code></td><td class="${good ? 'ok' : 'no'}">${status}</td><td>${type}</td><td>${good ? `<img class="probe" src="${u}" alt="">` : ''}</td></tr>`);
+                    $('sum').textContent = `доступно ${ok}, недоступно ${no}`;
+                }
+            }
+            $('run').disabled = false;
+        };
+    </script>
+</body>
+
+</html>

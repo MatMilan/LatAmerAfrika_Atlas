@@ -1,0 +1,33 @@
+{
+    "name": "atlas-lusofono",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Образовательный справочник: Африка и Латинская Америка. Первый этап — лузофонные страны.",
+    "engines": {
+        "node": ">=18"
+    },
+    "scripts": {
+        "dev": "node scripts/serve.mjs",
+        "stop": "node scripts/stop.mjs",
+        "doctor": "node scripts/doctor.mjs",
+        "fix:encoding": "node scripts/fix-encoding.mjs",
+        "validate": "node scripts/validate.mjs",
+        "deferred": "node scripts/deferred.mjs",
+        "lint:text": "node scripts/lint-text.mjs",
+        "check:media": "node scripts/update-media.mjs --check",
+        "check:local": "node scripts/check-local.mjs",
+        "check:http": "node scripts/check-http.mjs",
+        "update:media": "node scripts/update-media.mjs",
+        "fetch:assets": "node scripts/fetch-assets.mjs",
+        "update:geo50": "node scripts/update.mjs geo --res=50m",
+        "update:news": "node scripts/update.mjs news",
+        "update:officials": "node scripts/update.mjs officials",
+        "seed:officials": "node scripts/seed-officials.mjs",
+        "update:indicators": "node scripts/update.mjs indicators",
+        "probe:wb": "node scripts/wb-probe.mjs",
+        "update:geo": "node scripts/update.mjs geo",
+        "update:all": "node scripts/update.mjs all",
+        "coverage": "node scripts/coverage.mjs"
+    }
+}

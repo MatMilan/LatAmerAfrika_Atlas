@@ -1,0 +1,5 @@
+{
+  "words": ["SPARQL", "queijo", "García", "Torres", "Taller", "Wikipedia", "Wikidata", "Commons", "Natural", "Earth", "MyMemory", "LibreTranslate", "UNESCO", "CPLP", "CARICOM", "ASEAN", "Pachamama", "Pacha", "Mama", "Sistema", "Tchiloli", "Baluarte", "Nossa", "Senhora", "World", "Bank", "Human", "Development", "Index", "Mashramani", "Geisha", "Stabroek", "USMCA", "CENAPRED", "INSIVUMEH", "CONRED", "COPECO", "INETER", "SINAPRED", "SINAPROC", "NEMO", "IMN", "RSN", "CNE", "MARN", "SRE", "RREE", "MINEX", "MINFOR", "MIRE", "BIBIS", "INEGI", "INEC", "INEI", "INDEC", "DANE", "IBGE"],
+  "skipKeys": ["note", "method", "url", "u", "page", "img", "thumb", "full", "local", "file", "license", "artist", "id", "iso", "iso3", "qid", "m49", "title", "lang", "schema", "tld", "phone", "timezone", "coatSearch", "flagThumb", "flagFull", "flagPage", "flagLocal", "coatThumb", "coatFull", "coatPage", "coatLocal", "generatedAt", "retrievedAt", "asOf", "independence", "updated", "newsKeys", "official", "mfa", "stats"],
+  "skipFiles": ["data\\geo\\", "data\\credits.json"]
+}
