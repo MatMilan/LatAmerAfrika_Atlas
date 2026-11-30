@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:05:49.153Z",
+  "generatedAt": "2026-11-30T19:47:26.016Z",
   "cadenceDays": 7,
   "method": "Пакетный запрос Wikidata P35 и P6 с обязательной официальной сверкой министра иностранных дел",
   "note": "Пакетная сверка P35/P6 через Wikidata. Подтверждено значений: 151. Министры иностранных дел требуют официальной сверки. Сборка 2026-11-21c.",
@@ -8,7 +8,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Луис Инасиу Лула да Силва",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Palácio do Planalto",
@@ -30,7 +30,7 @@
       {
         "role": "Президент Республики",
         "name": "Антониу Жозе Сегуру",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidência da República",
@@ -40,7 +40,7 @@
       {
         "role": "Премьер-министр",
         "name": "Луиш Монтенегру",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo de Portugal",
@@ -62,7 +62,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Жоау Лоуренсу",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo de Angola",
@@ -84,7 +84,7 @@
       {
         "role": "Президент Республики",
         "name": "Даниэл Шапу",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Portal do Governo",
@@ -94,7 +94,7 @@
       {
         "role": "Премьер-министр",
         "name": "Maria Benvida Levy",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Portal do Governo",
@@ -116,7 +116,7 @@
       {
         "role": "Президент Республики",
         "name": "Жозе Мария Невеш",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidência",
@@ -126,7 +126,7 @@
       {
         "role": "Премьер-министр",
         "name": "Франсишку Авелину Виейра де Карвалью",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo de Cabo Verde",
@@ -148,7 +148,7 @@
       {
         "role": "Глава государства",
         "name": "Жозе Мариу Ваш",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo da Guiné-Bissau",
@@ -158,7 +158,7 @@
       {
         "role": "Премьер-министр",
         "name": "Руи Дуарте ди Баррош",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo da Guiné-Bissau",
@@ -180,7 +180,7 @@
       {
         "role": "Президент Республики",
         "name": "Карлуш Вила-Нова",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidência",
@@ -190,7 +190,7 @@
       {
         "role": "Премьер-министр",
         "name": "Américo Ramos",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governo",
@@ -212,7 +212,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Теодоро Обианг Нгема Мбасого",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Guinea Ecuatorial Press",
@@ -222,7 +222,7 @@
       {
         "role": "Премьер-министр",
         "name": "Мануэль Оса Нсуэ Нсуа",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Gobierno",
@@ -244,7 +244,7 @@
       {
         "role": "Президент Республики",
         "name": "Жозе Рамуш-Орта",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidência",
@@ -254,7 +254,7 @@
       {
         "role": "Премьер-министр",
         "name": "Шанана Гужмау",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Timor-Leste",
@@ -276,7 +276,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Хавьер Милей",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Casa Rosada",
@@ -298,7 +298,7 @@
       {
         "role": "Президент Республики",
         "name": "Хосе Антонио Каст",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Gobierno de Chile",
@@ -320,7 +320,7 @@
       {
         "role": "Президент Республики",
         "name": "Кейко Фухимори",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Gobierno del Perú",
@@ -352,7 +352,7 @@
       {
         "role": "Президент Республики",
         "name": "Абелардо де ла Эсприэлья",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Colombia",
@@ -374,7 +374,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Даниэль Нобоа",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia del Ecuador",
@@ -396,7 +396,7 @@
       {
         "role": "Президент Многонационального Государства",
         "name": "Родриго Пас Перейра",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Bolivia",
@@ -418,7 +418,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Педро Альяна",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia del Paraguay",
@@ -440,7 +440,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Яманду Орси",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Uruguay",
@@ -462,7 +462,7 @@
       {
         "role": "Глава государства",
         "name": "Дельси Родригес",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia",
@@ -484,7 +484,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Ирфаан Али",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -494,7 +494,7 @@
       {
         "role": "Премьер-министр",
         "name": "Марк Филлипс",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -516,7 +516,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Дженнифер Гирлингс-Саймонс",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Kabinet van de President",
@@ -548,7 +548,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Клаудия Шейнбаум",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de la República",
@@ -570,7 +570,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Джонни Брисеньо",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government Press Office",
@@ -580,7 +580,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -602,7 +602,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Бернардо Аревало",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Gobierno de Guatemala",
@@ -624,7 +624,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Насри Асфура",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Honduras",
@@ -646,7 +646,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Найиб Букеле",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de El Salvador",
@@ -668,7 +668,7 @@
       {
         "role": "Президент Республики",
         "name": "Даниэль Ортега",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Nicaragua",
@@ -690,7 +690,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Лаура Фернандес Дельгадо",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Costa Rica",
@@ -712,7 +712,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Хосе Рауль Мулино",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Panamá",
@@ -734,7 +734,7 @@
       {
         "role": "Президент Республики",
         "name": "Мигель Диас-Канель",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Cuba",
@@ -744,7 +744,7 @@
       {
         "role": "Премьер-министр",
         "name": "Мануэль Марреро Крус",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia de Cuba",
@@ -766,7 +766,7 @@
       {
         "role": "Глава государства",
         "name": "Conselho Presidencial de Transição",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -776,7 +776,7 @@
       {
         "role": "Глава правительства",
         "name": "Аликс Дидье Фис-Эме",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -798,7 +798,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Луис Абинадер",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidencia",
@@ -820,7 +820,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Эндрю Холнесс",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -830,7 +830,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "King's House",
@@ -852,7 +852,7 @@
       {
         "role": "Президент Республики",
         "name": "Кристин Кангалу",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -862,7 +862,7 @@
       {
         "role": "Премьер-министр",
         "name": "Камла Персад-Биссессар",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -884,7 +884,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Филип Дэвис",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -894,7 +894,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -916,7 +916,7 @@
       {
         "role": "Президент Республики",
         "name": "Сандра Мэйсон",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -926,7 +926,7 @@
       {
         "role": "Премьер-министр",
         "name": "Миа Моттли",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Prime Minister's Office",
@@ -948,7 +948,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Гастон Браун",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Antigua and Barbuda",
@@ -958,7 +958,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -980,7 +980,7 @@
       {
         "role": "Президент Содружества",
         "name": "Сильвани Бёртон",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -990,7 +990,7 @@
       {
         "role": "Премьер-министр",
         "name": "Рузвельт Скеррит",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -1012,7 +1012,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Дикон Митчелл",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Grenada",
@@ -1022,7 +1022,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -1044,7 +1044,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Терренс Дрю",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of St Kitts and Nevis",
@@ -1054,7 +1054,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -1076,7 +1076,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Филип Пьер",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Saint Lucia",
@@ -1086,7 +1086,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -1108,7 +1108,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Годвин Фрайдей",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of SVG",
@@ -1118,7 +1118,7 @@
       {
         "role": "Генерал-губернатор (представитель главы государства)",
         "name": "Карл III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Governor-General",
@@ -1204,7 +1204,7 @@
       {
         "role": "Премьер",
         "name": "Andrew Fahie",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of the Virgin Islands",
@@ -1260,7 +1260,7 @@
       {
         "role": "Губернатор (представитель главы государства)",
         "name": "Harriet Cross",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Montserrat",
@@ -1270,7 +1270,7 @@
       {
         "role": "Премьер",
         "name": "Reuben Meade",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Montserrat",
@@ -1282,7 +1282,7 @@
       {
         "role": "Президент Республики",
         "name": "Абдельмаджид Теббун",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -1292,7 +1292,7 @@
       {
         "role": "Премьер-министр",
         "name": "Sifi Ghrieb",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Premier ministère",
@@ -1314,7 +1314,7 @@
       {
         "role": "Президент Республики",
         "name": "Абдель Фаттах Халиль ас-Сиси",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Presidency",
@@ -1324,7 +1324,7 @@
       {
         "role": "Премьер-министр",
         "name": "Мустафа Мадбули",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Cabinet",
@@ -1346,7 +1346,7 @@
       {
         "role": "Глава государства",
         "name": "Мухаммед аль-Менфи",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Ливии",
@@ -1356,7 +1356,7 @@
       {
         "role": "Глава правительства",
         "name": "Абдель Хамид Дбейба",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Ливии",
@@ -1378,7 +1378,7 @@
       {
         "role": "Король (глава государства)",
         "name": "Мухаммед VI",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Maroc.ma",
@@ -1388,7 +1388,7 @@
       {
         "role": "Глава правительства",
         "name": "Фатима Эззахра Эль-Мансури",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Chef du gouvernement",
@@ -1410,7 +1410,7 @@
       {
         "role": "Глава государства",
         "name": "Абдель Фаттах аль-Бурхан",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Судана",
@@ -1420,7 +1420,7 @@
       {
         "role": "Глава правительства",
         "name": "Абдалла Хамдук",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Судана",
@@ -1442,7 +1442,7 @@
       {
         "role": "Президент Республики",
         "name": "Каис Саид",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -1452,7 +1452,7 @@
       {
         "role": "Глава правительства",
         "name": "Сара Заафрани",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Chef du gouvernement",
@@ -1474,7 +1474,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Дума Боко",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Botswana",
@@ -1496,7 +1496,7 @@
       {
         "role": "Король (глава государства)",
         "name": "Летсие III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Lesotho",
@@ -1506,7 +1506,7 @@
       {
         "role": "Премьер-министр",
         "name": "Сэм Матекане",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Lesotho",
@@ -1528,7 +1528,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Нетумбо Нанди-Ндайтва",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -1550,7 +1550,7 @@
       {
         "role": "Король (глава государства)",
         "name": "Мсвати III",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Eswatini",
@@ -1560,7 +1560,7 @@
       {
         "role": "Премьер-министр",
         "name": "Рассел Дламини",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Government of Eswatini",
@@ -1582,7 +1582,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Сирил Рамафоса",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "The Presidency",
@@ -1604,7 +1604,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Ромуальд Ваданьи",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence du Bénin",
@@ -1626,7 +1626,7 @@
       {
         "role": "Глава государства",
         "name": "Ибраим Траоре",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Буркина-Фасо",
@@ -1636,7 +1636,7 @@
       {
         "role": "Глава правительства",
         "name": "Аполлинер Йоахим Кьелем де Тамбела",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Буркина-Фасо",
@@ -1658,7 +1658,7 @@
       {
         "role": "Президент Республики",
         "name": "Алассан Уаттара",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de Côte d'Ivoire",
@@ -1668,7 +1668,7 @@
       {
         "role": "Премьер-министр",
         "name": "Робер Мамбе",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1690,7 +1690,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Адама Бэрроу",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -1712,7 +1712,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Джон Драмани Махама",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -1734,7 +1734,7 @@
       {
         "role": "Глава государства",
         "name": "Мамади Думбуя",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Гвинеи",
@@ -1744,7 +1744,7 @@
       {
         "role": "Глава правительства",
         "name": "Амаду Ури Ба",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1766,7 +1766,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Джозеф Бокай",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Executive Mansion",
@@ -1788,7 +1788,7 @@
       {
         "role": "Глава государства",
         "name": "Ассими Гоита",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Мали",
@@ -1798,7 +1798,7 @@
       {
         "role": "Глава правительства",
         "name": "Абдулай Майга",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1820,7 +1820,7 @@
       {
         "role": "Президент Республики",
         "name": "Мухаммед ульд аш-Шейх аль-Газуани",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1830,7 +1830,7 @@
       {
         "role": "Премьер-министр",
         "name": "Мохтар ульд Джай",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1852,7 +1852,7 @@
       {
         "role": "Глава государства",
         "name": "Омар Чиани",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Нигера",
@@ -1862,7 +1862,7 @@
       {
         "role": "Глава правительства",
         "name": "Али Ламин Зейн",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1884,7 +1884,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Бола Тинубу",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -1906,7 +1906,7 @@
       {
         "role": "Президент Республики",
         "name": "Бассиру Диомай Фай",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence du Sénégal",
@@ -1916,7 +1916,7 @@
       {
         "role": "Премьер-министр",
         "name": "Бассиру Диомай Фай",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1938,7 +1938,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Джулиус Маада Био",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -1960,7 +1960,7 @@
       {
         "role": "Президент Совета министров",
         "name": "Жан-Люсьен Сави де Тове",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -1992,7 +1992,7 @@
       {
         "role": "Президент Республики",
         "name": "Поль Бийя",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2002,7 +2002,7 @@
       {
         "role": "Премьер-министр",
         "name": "Жозеф Нгют",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Services du Premier ministre",
@@ -2024,7 +2024,7 @@
       {
         "role": "Глава государства",
         "name": "Фостен-Аршанж Туадера",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы ЦАР",
@@ -2034,7 +2034,7 @@
       {
         "role": "Глава правительства",
         "name": "Феликс Молуа",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2056,7 +2056,7 @@
       {
         "role": "Глава государства",
         "name": "Махамат Деби",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Чада",
@@ -2066,7 +2066,7 @@
       {
         "role": "Глава правительства",
         "name": "Падаке Альбер Пахими",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2088,7 +2088,7 @@
       {
         "role": "Президент Республики",
         "name": "Дени Сассу-Нгессо",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2098,7 +2098,7 @@
       {
         "role": "Премьер-министр",
         "name": "Анатоль Макоссо",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2120,7 +2120,7 @@
       {
         "role": "Президент Республики",
         "name": "Феликс Чисекеди",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2130,7 +2130,7 @@
       {
         "role": "Премьер-министр",
         "name": "Сильвестр Илунга",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2152,7 +2152,7 @@
       {
         "role": "Глава государства",
         "name": "Брис Олиги Нгема",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Габона",
@@ -2162,7 +2162,7 @@
       {
         "role": "Глава правительства",
         "name": "Раймон Ндонг Сима",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2184,7 +2184,7 @@
       {
         "role": "Президент Союза",
         "name": "Азали Ассумани",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de l'Union",
@@ -2206,7 +2206,7 @@
       {
         "role": "Президент Республики",
         "name": "Исмаил Омар Гелле",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2216,7 +2216,7 @@
       {
         "role": "Премьер-министр",
         "name": "Камил Абдулкадер Мохамед",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2238,7 +2238,7 @@
       {
         "role": "Президент Республики",
         "name": "Микаэль Рандрианирина",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2248,7 +2248,7 @@
       {
         "role": "Премьер-министр",
         "name": "Mamitiana Rajaonarison",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Primature",
@@ -2270,7 +2270,7 @@
       {
         "role": "Президент Республики",
         "name": "Дхарам Гокхул",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -2280,7 +2280,7 @@
       {
         "role": "Премьер-министр",
         "name": "Правинд Джагнот",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Prime Minister's Office",
@@ -2302,7 +2302,7 @@
       {
         "role": "Президент Республики",
         "name": "Патрик Эрмини",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -2324,7 +2324,7 @@
       {
         "role": "Президент Федеративной Республики",
         "name": "Хасан Шейх Махмуд",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Villa Somalia",
@@ -2334,7 +2334,7 @@
       {
         "role": "Премьер-министр",
         "name": "Хамза Абди Барре",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -2356,7 +2356,7 @@
       {
         "role": "Президент Государства",
         "name": "Исайяс Афеворки",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные источники Эритреи",
@@ -2378,7 +2378,7 @@
       {
         "role": "Премьер-министр (глава правительства)",
         "name": "Абий Ахмед Али",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -2388,7 +2388,7 @@
       {
         "role": "Президент Республики",
         "name": "Тайе Ацке-Селассие",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -2410,7 +2410,7 @@
       {
         "role": "Президент Республики",
         "name": "Эварист Ндайишимийе",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Présidence de la République",
@@ -2432,7 +2432,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Уильям Руто",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -2454,7 +2454,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Питер Мутарика",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -2476,7 +2476,7 @@
       {
         "role": "Президент Республики",
         "name": "Поль Кагаме",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
@@ -2486,7 +2486,7 @@
       {
         "role": "Премьер-министр",
         "name": "Justin Nsengiyumva",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -2508,7 +2508,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Самия Хасан Сулуху",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Ikulu",
@@ -2518,7 +2518,7 @@
       {
         "role": "Премьер-министр",
         "name": "Самия Хасан Сулуху",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the Prime Minister",
@@ -2540,7 +2540,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Йовери Кагута Мусевени",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -2562,7 +2562,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Салва Киир",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Официальные органы Южного Судана",
@@ -2584,7 +2584,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Хакаинде Хичилема",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "State House",
@@ -2606,7 +2606,7 @@
       {
         "role": "Президент (глава государства и правительства)",
         "name": "Эммерсон Мнангагва",
-        "asOf": "2026-11-27",
+        "asOf": "2026-11-30",
         "status": "verified",
         "source": {
           "t": "Office of the President",
